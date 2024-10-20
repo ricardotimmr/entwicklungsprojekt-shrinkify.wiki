@@ -1,1 +1,1 @@
-Willkommen auf der Shrinkify Seite!
+Willkommen auf der Shrinkify Wiki Seite!
