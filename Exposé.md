@@ -13,6 +13,8 @@ Kunden-Upload via personalisierten Link: Kunden erhalten einen Link, über den s
 Admin-Dashboard: Administratoren können Komprimierungsparameter und Limits für die Dateigröße festlegen sowie den Status der Kunden überwachen.
 Guthaben- und Zeitlimits: Admins können festlegen, wie viele Dateien hochgeladen werden dürfen und wann Links ablaufen.
 
-## Zielgruppe: Die Anwendung richtet sich an Unternehmen und CMS-Administratoren, die sicherstellen wollen, dass hochgeladene Dateien optimiert sind, sowie an Endkunden, die ohne technisches Wissen Dateien hochladen möchten.
+## Zielgruppe 
+Die Anwendung richtet sich an Unternehmen und CMS-Administratoren, die sicherstellen wollen, dass hochgeladene Dateien optimiert sind, sowie an Endkunden, die ohne technisches Wissen Dateien hochladen möchten.
 
-## Fazit: Diese Web-Anwendung vereinfacht den Upload-Prozess und optimiert Dateien für CMS-Systeme, bietet dabei eine intuitive Benutzererfahrung und adressiert typische Probleme von Speicherplatz und Performance bei großen Dateien.
+## Fazit 
+Diese Web-Anwendung vereinfacht den Upload-Prozess und optimiert Dateien für CMS-Systeme, bietet dabei eine intuitive Benutzererfahrung und adressiert typische Probleme von Speicherplatz und Performance bei großen Dateien.
