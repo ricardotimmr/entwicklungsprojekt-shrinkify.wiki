@@ -27,11 +27,44 @@ Die Web-Anwendung bietet eine Lösung für Kunden, die Dateien wie Bilder, Video
 
 ## Funktionen der Anwendung
 
-- **Automatische Optimierung** von Bildern (JPEG, PNG, GIF), Videos (MP4, AVI) und Audiodateien (MP3, WAV).
-- **Personalisierte Links** für Kunden zum einfachen Datei-Upload.
-- **Guthaben-System** zur Begrenzung der Dateianzahl oder -größe für jeden Kunden.
-- **Direkter Download** der optimierten Dateien nach der Verarbeitung.
-- **Admin-Dashboard** zur Verwaltung der Dateigrößen-Vorgaben, Komprimierungsraten und der generierten Links für Kunden.
+1. **Automatische Dateikomprimierung und Optimierung:**
+   - Die Web-Anwendung unterstützt verschiedene Dateiformate, darunter:
+     - Bilder: JPEG, PNG
+     - Videos: MP4, MOV
+     - Audiodateien: MP3, WAV
+   - Dateien werden automatisch nach vorgegebenen Parametern (z.B. Dateigröße, Auflösung, Komprimierungsgrad) optimiert.
+
+2. **Einfacher und personalisierter Dateiupload:**
+   - Kunden können Dateien über einen personalisierten Link hochladen, ohne manuelle Anpassungen vornehmen zu müssen.
+   - Der Link enthält die voreingestellten Optimierungsparameter und sorgt für eine nahtlose Benutzererfahrung.
+
+3. **Guthaben- und Limit-System:**
+   - Admins können für jeden Kunden ein individuelles Guthaben festlegen, das die Anzahl oder Größe der hochladbaren Dateien begrenzt.
+   - Kunden werden informiert, wenn ihr Upload-Limit erreicht ist.
+
+4. **Zeitraum-Begrenzung für Links:**
+   - Personalisierte Links sind nur für einen bestimmten Zeitraum gültig und nur von dem zugewiesenen Kunden nutzbar.
+
+5. **Direkter Download der optimierten Dateien:**
+   - Nach dem Hochladen und der automatischen Optimierung können Kunden die Dateien direkt über einen Download-Button herunterladen.
+
+6. **Admin-Dashboard für Einstellungen:**
+   - Admins können über ein übersichtliches Dashboard Vorgaben für die Dateikomprimierung, Dateigröße und Auflösung festlegen.
+   - Das Dashboard ermöglicht auch die Erstellung und Verwaltung von personalisierten Links sowie die Überwachung des verbleibenden Guthabens der Kunden.
+
+7. **Responsives Design:**
+   - Sowohl das Admin-Dashboard als auch die Kunden-Oberfläche sind vollständig mobilfreundlich und passen sich verschiedenen Bildschirmgrößen an.
+
+8. **Fehlermeldungen und Upload-Abbruch:**
+   - Kunden erhalten verständliche Fehlermeldungen, wenn Probleme auftreten (z.B. Dateiformat nicht unterstützt).
+   - Der Upload-Vorgang kann jederzeit abgebrochen werden, falls eine falsche Datei ausgewählt wurde.
+
+9. **Fortschrittsanzeige:**
+   - Während des Uploads und der Optimierung sehen Kunden eine Fortschrittsanzeige, die den Status des Prozesses zeigt.
+
+10. **Benachrichtigungen:**
+    - Kunden werden benachrichtigt, wenn ihre Dateien erfolgreich optimiert wurden und bereit zum Download sind.
+    - Optional können Benachrichtigungen per E-Mail versendet werden, wenn Dateien zur Verfügung stehen oder das Guthaben erschöpft ist.
 
 ---
 
