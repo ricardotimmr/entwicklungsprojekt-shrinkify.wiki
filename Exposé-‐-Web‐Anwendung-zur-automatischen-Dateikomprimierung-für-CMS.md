@@ -1,4 +1,3 @@
-# Web-Anwendung zur automatischen Dateikomprimierung für CMS
 ## Projektbeschreibung
 Das Projekt Shrinkify dreht sich um die Entwicklung einer Web-Anwendung, die große Dateien, wie Bilder, Videos und Audiodateien, automatisch optimiert, bevor sie in ein Content-Management-System (CMS) hochgeladen werden. Dadurch werden Speicherprobleme gelöst und Performance-Einbußen durch zu große Dateien vermieden. Kunden können über personalisierte Links ihre Dateien einfach hochladen, die dann automatisch komprimiert und bereit für den Upload gemacht werden, ohne dass sie sich um technische Details kümmern müssen. Admins haben dabei die Kontrolle und können festlegen, wie groß die Dateien sein dürfen und wie stark sie optimiert werden.
 
