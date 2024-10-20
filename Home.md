@@ -1,4 +1,4 @@
-# Willkommen zum Projekt-Wiki: Web-Anwendung zur Optimierung von Bildern, Videos und Audiodateien
+# Willkommen zum Projekt-Wiki
 
 Willkommen im Wiki der Web-Anwendung zur Dateikomprimierung! Dieses Projekt hat das Ziel, eine einfache und effiziente Möglichkeit für Kunden zu bieten, große Bilder, Videos und Audiodateien vor dem Hochladen in ein Content-Management-System (CMS) automatisch zu optimieren. Hier findest du alle relevanten Informationen zur Entwicklung, den Funktionen und der Nutzung dieser Anwendung.
 
