@@ -1,5 +1,3 @@
-# Marktanalyse für Shrinkify
-
 Die Marktanalyse zeigt, dass Shrinkify in einem wettbewerbsintensiven Umfeld für Medienoptimierungstools startet. Zu den etablierten Anbietern zählen **Cloudinary**, **TinyPNG** und **Kraken.io**.
 
 ## Wettbewerber
