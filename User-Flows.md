@@ -1,1 +1,1 @@
-![EP - User Flowchart](https://github.com/user-attachments/assets/93e83d09-bf46-4795-98bc-287695cbb4dd)
+![EP - User Flowchart](https://github.com/user-attachments/assets/7b26d5e8-a870-4d63-825c-494753a7cbc3)
