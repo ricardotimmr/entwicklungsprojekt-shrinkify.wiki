@@ -1,1 +1,1 @@
-![EP - Concept Map](https://github.com/user-attachments/assets/556c468c-4793-4665-9b90-5bab4318b352)
+![EP - Concept Map](https://github.com/user-attachments/assets/b7b0cd06-0b32-4339-9746-646e347ab028)
