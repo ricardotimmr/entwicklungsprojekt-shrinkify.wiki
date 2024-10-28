@@ -29,7 +29,8 @@ Die Projektmitwirkenden an Shrinkify sind:
 Cosima Hiromi Zink
 Mia Charlotte Henrichsmeyer
 Ricardo Timm
-Modelle
+
+##Modelle
 
 Concept-Map: https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Concept-Map
 
