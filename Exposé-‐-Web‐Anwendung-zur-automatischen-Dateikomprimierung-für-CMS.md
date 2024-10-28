@@ -22,7 +22,7 @@ Zusätzlich erfordert Shrinkify eine hohe Skalierbarkeit und Parallelverarbeitun
 Ein weiterer zentraler Aspekt sind die Sicherheitsanforderungen. Um unautorisierten Zugriff zu verhindern, müssen die generierten Links sicher gestaltet sein. Zudem sollte ein System zur Dateiprüfung implementiert werden, um potenziell schädliche Dateien frühzeitig zu erkennen und zu blockieren.
 
 ## Aktueller Stand
-Aktuell haben wir bereits eine Concept Map erstellt, alle Use Cases sowie User Flow Charts für Admins und Kunden verfasst. Zusätzlich wurde eine Marktrecherche durchgeführt, um bestehende Lösungen und deren Schwächen zu analysieren.
+Aktuell haben wir bereits eine Concept Map erstellt, alle Use Cases sowie User Flow Charts für Content-Manager und Unternehmen/Einzelpersonen verfasst. Zusätzlich wurde eine Marktrecherche durchgeführt, um bestehende Lösungen und deren Schwächen zu analysieren.
 
 ## Contributors
 Die Projektmitwirkenden an Shrinkify sind:
