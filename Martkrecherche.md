@@ -12,6 +12,8 @@ TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es i
 
 ### Kraken.io
 Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für Bilder. Es lässt sich in verschiedene CMS-Plattformen integrieren und bietet eine API zur Automatisierung von Prozessen. Die Unterstützung für Video- und Audioformate ist jedoch begrenzt, was Kraken.io in seiner Vielseitigkeit einschränkt.
+<img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 34 06" src="https://github.com/user-attachments/assets/72eab46b-603f-4368-b274-931d2262f877">
+
 
 ## Markttrends
 Die Nachfrage nach Medienoptimierungstools nimmt zu, da Unternehmen die Performance ihrer Webseiten verbessern und Speicherkosten senken möchten. Viele Kunden suchen nach Lösungen, die bei hoher Upload-Frequenz funktionieren und wenig technisches Wissen voraussetzen. In diesem Kontext könnte Shrinkifys Ansatz mit personalisierten Upload-Links als Alleinstellungsmerkmal hervorstechen. Diese Funktion könnte besonders für Kunden von Vorteil sein, die eine einfache Verwaltung ohne komplexe technische Konfigurationen wünschen. Zudem könnte die Integration von Audio-Kompression und ein benutzerfreundliches Admin-Dashboard dazu beitragen, eine Marktlücke zu schließen und sowohl technisch unerfahrene Endnutzer als auch CMS-Administratoren anzusprechen.
