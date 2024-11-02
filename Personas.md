@@ -1,4 +1,5 @@
 ### Jonas Weber
+<img width="132" alt="Bildschirmfoto 2024-11-02 um 11 58 10" src="https://github.com/user-attachments/assets/c4889469-bc5b-4648-8f6b-62ae42b2461a">
 * Name: Jonas Weber
 * Alter: 38 Jahre
 * Geschlecht: Männlich
@@ -11,6 +12,7 @@
 * Interessen: Rennrad fahren, Gartenarbeit an freien Wochenenden
 
 ### Lara Fischer
+<img width="113" alt="Bildschirmfoto 2024-11-02 um 11 45 52" src="https://github.com/user-attachments/assets/2373a242-a74c-4d43-91c6-79e100c7b500">
 * Name: Lara Fischer
 * Alter: 27 Jahre
 * Geschlecht: Weiblich
@@ -23,6 +25,7 @@
 * Interessen: True Crime Podcasts, liest gerne Fantasy Romane
 
 ### Max Müller
+<img width="132" alt="Bildschirmfoto 2024-11-02 um 11 58 01" src="https://github.com/user-attachments/assets/99039950-501c-4f78-bb2c-1ae82393c79a">
 * Name: Max Müller
 * Alter: 30 Jahre
 * Geschlecht: Männlich
