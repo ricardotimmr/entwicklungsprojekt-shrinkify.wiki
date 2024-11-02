@@ -22,6 +22,11 @@ Zusätzlich erfordert Shrinkify eine hohe Skalierbarkeit und Parallelverarbeitun
 Ein weiterer zentraler Aspekt sind die Sicherheitsanforderungen. Um unautorisierten Zugriff zu verhindern, müssen die generierten Links sicher gestaltet sein. Zudem sollte ein System zur Dateiprüfung implementiert werden, um potenziell schädliche Dateien frühzeitig zu erkennen und zu blockieren.
 
 ## Marktrecherche
+Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. Die Plattform ermöglicht nicht nur automatische Kompression und Auflösungsanpassungen, sondern optimiert auch das Streaming von Videos. Aufgrund ihrer Vielseitigkeit und Funktionalitäten wird Cloudinary häufig von großen Unternehmen genutzt, die eine komplexe Medienverwaltung benötigen. Das Tool unterstützt auch die Verbesserung der Ladezeiten von Webseiten, was es für viele Nutzer attraktiv macht.
+TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es ist besonders benutzerfreundlich und richtet sich an Nutzer, die eine einfache Lösung zur Bildkompression suchen, ohne sich mit technischen Details auseinandersetzen zu müssen. Obwohl die Funktionen für Administratoren begrenzt sind, spricht TinyPNG eine ähnliche Zielgruppe an, da es auch technisch weniger versierte Nutzer bedient.
+Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für Bilder. Es lässt sich in verschiedene CMS-Plattformen integrieren und bietet eine API zur Automatisierung von Prozessen. Die Unterstützung für Video- und Audioformate ist jedoch begrenzt, was Kraken.io in seiner Vielseitigkeit einschränkt.
+
+Die gesamte Marktrecherche [hier](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Martkrecherche)
 
 ## Aktueller Stand
 Aktuell wurde bereits eine Concept Map erstellt, alle Use Cases sowie User Flow Charts für Content-Manager und Unternehmen/Einzelpersonen verfasst. Zusätzlich wurde eine Marktrecherche durchgeführt, um bestehende Lösungen und deren Schwächen zu analysieren.
