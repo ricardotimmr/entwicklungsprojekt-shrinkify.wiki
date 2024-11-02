@@ -40,6 +40,8 @@
 * Family: Verheiratet, keine Kinder
 * Interessen: Fotografie, Reisen
 
+
+
 **Pixel & Code Technologies:** IT-Firma, die sich auf die Erstellung von Websites spezialisiert hat
 
 **MediaFlare:** Werbe- und Social-Media-Agentur
