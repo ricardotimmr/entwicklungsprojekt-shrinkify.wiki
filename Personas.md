@@ -26,7 +26,7 @@
 * Name: Max Müller
 * Alter: 30 Jahre
 * Geschlecht: Männlich
-* Job Titel: Marketing Specialist bei MediaFlare
+* Job Titel: Marketing Specialist bei MediaFlare (seit 5 Monaten)
 * Work Hours: 40-45 Stunden pro Woche
 * Ausbildung: Bachelor in Marketing und Kommunikationswissenschaften
 * Standort: Hamburg, Deutschland
