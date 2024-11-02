@@ -2,7 +2,7 @@
 * Name: Jonas Weber
 * Alter: 38 Jahre
 * Geschlecht: Männlich
-* Job Titel: Projektleiter bei Pixel & Code Technologies
+* Job Titel: Projektleiter bei Pixel & Code Technologies (seit 15 Jahren)
 * Work Hours: 40-45 Stunden pro Woche
 * Ausbildung: Bachelor in Informatik mit Schwerpunkt Webentwicklung
 * Standort: Berlin, Deutschland
@@ -14,7 +14,7 @@
 * Name: Lara Fischer
 * Alter: 27 Jahre
 * Geschlecht: Weiblich
-* Job Titel: Creative Director bei MediaFlare
+* Job Titel: Creative Director bei MediaFlare (seit 3 Jahren)
 * Work Hours: 45-50 Stunden pro Woche
 * Ausbildung: Master in Kommunikationswissenschaften und Medienmanagement
 * Standort: Hamburg, Deutschland
@@ -22,6 +22,17 @@
 * Family: Ledig, lebt mit Partner zusammen
 * Interessen: True Crime Podcasts, liest gerne Fantasy Romane
 
+### Max Müller
+* Name: Max Müller
+* Alter: 30 Jahre
+* Geschlecht: Männlich
+* Job Titel: Marketing Specialist bei MediaFlare
+* Work Hours: 40-45 Stunden pro Woche
+* Ausbildung: Bachelor in Marketing und Kommunikationswissenschaften
+* Standort: Hamburg, Deutschland
+* Einkommen: 50.000 EUR pro Jahr
+* Family: Verheiratet, keine Kinder
+* Interessen: Fotografie, Reisen, digitales Marketing
 
 ## Mögliche Problemstellung (Szenario)
 Jonas Weber, der erfahrene Projektleiter bei Pixel & Code Technologies, und Lara Fischer, die kreative Creative Director bei MediaFlare, arbeiten gemeinsam an der Entwicklung einer neuen Website für MediaFlare. Lara ist dafür verantwortlich, sicherzustellen, dass die Website die visuelle Identität und die kreativen Anforderungen von MediaFlare widerspiegelt. Sie benötigt einen reibungslosen Prozess, um große Mediendateien effizient und ohne technische Schwierigkeiten hochzuladen. Jonas übernimmt die technische Umsetzung und muss eine robuste Website entwickeln, die die hohen Ansprüche von MediaFlare an Performance und Benutzerfreundlichkeit erfüllt.
