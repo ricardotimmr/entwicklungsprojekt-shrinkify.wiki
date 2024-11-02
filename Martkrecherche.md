@@ -5,16 +5,42 @@ Die Marktanalyse zeigt, dass Shrinkify in einem wettbewerbsintensiven Umfeld fü
 ### Cloudinary
 Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. Die Plattform ermöglicht nicht nur automatische Kompression und Auflösungsanpassungen, sondern optimiert auch das Streaming von Videos. Aufgrund ihrer Vielseitigkeit und Funktionalitäten wird Cloudinary häufig von großen Unternehmen genutzt, die eine komplexe Medienverwaltung benötigen. Das Tool unterstützt auch die Verbesserung der Ladezeiten von Webseiten, was es für viele Nutzer attraktiv macht.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 32 28" src="https://github.com/user-attachments/assets/a590a75c-a192-4f96-86ed-066c170c1a86">
+Pro: 
+- viele Optionen Assets einzufügen (image search google, web adress, dropbox)
+- Media Library
+- Bildbearbeitung
+- auch Video Optimierung
+- unterstützt Performance der Website
+
+Kontra: 
+- Anmeldung
 
 
 ### TinyPNG
 TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es ist besonders benutzerfreundlich und richtet sich an Nutzer, die eine einfache Lösung zur Bildkompression suchen, ohne sich mit technischen Details auseinandersetzen zu müssen. Obwohl die Funktionen für Administratoren begrenzt sind, spricht TinyPNG eine ähnliche Zielgruppe an, da es auch technisch weniger versierte Nutzer bedient.
 <img width="1728" alt="Bildschirmfoto 2024-11-02 um 10 35 25" src="https://github.com/user-attachments/assets/aef99868-0d06-4b38-b361-62f8aaa22362">
+Pro:
+- mehrere Uploadmöglichkeiten (dropbox etc.)
+- Bildbearbeitung
+- keine Anmeldung nötig
+- API
+- unterstützt Performance der Website
+
+Kontra:
+- nimmt begrenzte Anzahl von Dateiformaten an
+- Pro Version für einige Features nötig
 
 ### Kraken.io
 Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für Bilder. Es lässt sich in verschiedene CMS-Plattformen integrieren und bietet eine API zur Automatisierung von Prozessen. Die Unterstützung für Video- und Audioformate ist jedoch begrenzt, was Kraken.io in seiner Vielseitigkeit einschränkt.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 34 06" src="https://github.com/user-attachments/assets/72eab46b-603f-4368-b274-931d2262f877">
+Pro: 
+- Verschiedene Upload Möglichkeiten (Dropbox, ZIP etc.)
+- Resizing 
+- keine Anmeldung möglich
 
+Kontra:
+- Pro Version für einige Features nötig
+- eigene Angaben für Kompression
 
 ## Markttrends
 Die Nachfrage nach Medienoptimierungstools nimmt zu, da Unternehmen die Performance ihrer Webseiten verbessern und Speicherkosten senken möchten. Viele Kunden suchen nach Lösungen, die bei hoher Upload-Frequenz funktionieren und wenig technisches Wissen voraussetzen. In diesem Kontext könnte Shrinkifys Ansatz mit personalisierten Upload-Links als Alleinstellungsmerkmal hervorstechen. Diese Funktion könnte besonders für Kunden von Vorteil sein, die eine einfache Verwaltung ohne komplexe technische Konfigurationen wünschen. Zudem könnte die Integration von Audio-Kompression und ein benutzerfreundliches Admin-Dashboard dazu beitragen, eine Marktlücke zu schließen und sowohl technisch unerfahrene Endnutzer als auch CMS-Administratoren anzusprechen.
