@@ -5,14 +5,14 @@ Die Marktanalyse zeigt, dass Shrinkify in einem wettbewerbsintensiven Umfeld fü
 ### Cloudinary
 Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. Die Plattform ermöglicht nicht nur automatische Kompression und Auflösungsanpassungen, sondern optimiert auch das Streaming von Videos. Aufgrund ihrer Vielseitigkeit und Funktionalitäten wird Cloudinary häufig von großen Unternehmen genutzt, die eine komplexe Medienverwaltung benötigen. Das Tool unterstützt auch die Verbesserung der Ladezeiten von Webseiten, was es für viele Nutzer attraktiv macht.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 32 28" src="https://github.com/user-attachments/assets/a590a75c-a192-4f96-86ed-066c170c1a86">
-**Pro: **
+**Pro:**
 - viele Optionen Assets einzufügen (image search google, web adress, dropbox)
 - Media Library
 - Bildbearbeitung
 - auch Video Optimierung
 - unterstützt Performance der Website
 
-**Kontra: **
+**Kontra:**
 - Anmeldung
 
 
@@ -33,7 +33,7 @@ TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es i
 ### Kraken.io
 Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für Bilder. Es lässt sich in verschiedene CMS-Plattformen integrieren und bietet eine API zur Automatisierung von Prozessen. Die Unterstützung für Video- und Audioformate ist jedoch begrenzt, was Kraken.io in seiner Vielseitigkeit einschränkt.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 34 06" src="https://github.com/user-attachments/assets/72eab46b-603f-4368-b274-931d2262f877">
-**Pro: **
+**Pro:**
 - Verschiedene Upload Möglichkeiten (Dropbox, ZIP etc.)
 - Resizing 
 - keine Anmeldung möglich
