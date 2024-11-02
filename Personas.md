@@ -40,6 +40,9 @@
 * Family: Verheiratet, keine Kinder
 * Interessen: Fotografie, Reisen
 
+**Pixel & Code Technologies:** IT-Firma, die sich auf die Erstellung von Websites spezialisiert hat
+**MediaFlare:** Werbe- und Social-Media-Agentur
+
 ## Mögliche Problemstellung (Szenario)
 Jonas Weber, der erfahrene Projektleiter bei Pixel & Code Technologies, und Lara Fischer, die kreative Creative Director bei MediaFlare, arbeiten gemeinsam an der Entwicklung einer neuen Website für MediaFlare. Lara ist dafür verantwortlich, sicherzustellen, dass die Website die visuelle Identität und die kreativen Anforderungen von MediaFlare widerspiegelt. Dafür arbeitet sie eng mit Max zusammen. Die beiden arbeiten an einem einprägsamen Werbekonzept mit tollen Fotos und Videos. Jonas übernimmt die technische Umsetzung und muss eine robuste Website entwickeln, die die hohen Ansprüche von MediaFlare an Performance und Benutzerfreundlichkeit erfüllt.
 
