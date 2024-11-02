@@ -15,11 +15,13 @@ Asset-Owner von Shrinkify sind Unternehmen oder Einzelpersonen, die regelmäßig
 Content-Manager sind CMS-Administratoren oder IT-Mitarbeiter, die für das Datei-Management zuständig sind. Sie definieren die Komprimierungseinstellungen, legen also fest, wie stark Dateien komprimiert werden und welche Formate und Auflösungen zulässig sind. Zusätzlich überwachen sie die Nutzerkontingente, indem sie Limits für Dateigrößen und Upload-Volumen setzen, um Speicherressourcen effizient zu verwalten. Admins erstellen und verwalten personalisierte Upload-Links mit voreingestellten Komprimierungs- und Upload-Parametern, die auch zeitlich begrenzt oder wiederverwendbar sein können. Bei technischen Problemen erhalten sie automatische Benachrichtigungen und leisten bei Bedarf Support, um sicherzustellen, dass der Upload-Prozess reibungslos verläuft.
 
 ## Proof of Concepts -> in Tabelle umformen
-Um sicherzustellen, dass Shrinkify die beabsichtigten Ziele erreicht, wurden bereits in der Planungsphase einige potenzielle Herausforderungen identifiziert und analysiert. Eine der größten Herausforderungen besteht im Umgang mit großen Dateien: Die Anwendung muss große Dateien schnell und ohne Verzögerungen verarbeiten können, was vor allem bei umfangreichen Video- oder Audiodateien zu Engpässen führen könnte.
-
-Zusätzlich erfordert Shrinkify eine hohe Skalierbarkeit und Parallelverarbeitung, da die Anwendung für eine gleichzeitige Nutzung durch mehrere Asset-Owner ausgelegt ist. Es muss gewährleistet sein, dass das System auch bei starker Auslastung stabil bleibt und die Performance nicht nachlässt. Auch der Upload-Prozess spielt eine wichtige Rolle: Der Upload sollte intuitiv gestaltet sein, damit auch unerfahrene Nutzer problemlos Dateien hochladen können. Technische Herausforderungen könnten hier das Benutzererlebnis negativ beeinflussen.
-
-Ein weiterer zentraler Aspekt sind die Sicherheitsanforderungen. Um unautorisierten Zugriff zu verhindern, müssen die generierten Links sicher gestaltet sein. Zudem sollte ein System zur Dateiprüfung implementiert werden, um potenziell schädliche Dateien frühzeitig zu erkennen und zu blockieren.
+| Priorität | Herausforderung                              | Beschreibung                                                                                  |
+|-----------|----------------------------------------------|-----------------------------------------------------------------------------------------------|
+| 1         | Umgang mit großen Dateien                   | Sicherstellen, dass große Dateien schnell und ohne Verzögerungen verarbeitet werden können.   |
+| 2         | Skalierbarkeit und Parallelverarbeitung     | Gewährleisten, dass das System bei gleichzeitiger Nutzung mehrerer Asset-Owner stabil bleibt.|
+| 3         | Intuitiver Upload-Prozess                   | Einen benutzerfreundlichen Upload-Prozess entwickeln, der auch für unerfahrene Nutzer geeignet ist. |
+| 4         | Sicherheitsanforderungen                    | Schutz vor unautorisiertem Zugriff durch sichere Links und Implementierung eines Dateiprüfungssystems. |
+| 5         | Performance bei starker Auslastung          | Sicherstellen, dass die Leistung auch bei hoher Auslastung nicht beeinträchtigt wird.         |
 
 ## Marktrecherche
 Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. Die Plattform ermöglicht nicht nur automatische Kompression und Auflösungsanpassungen, sondern optimiert auch das Streaming von Videos. Aufgrund ihrer Vielseitigkeit und Funktionalitäten wird Cloudinary häufig von großen Unternehmen genutzt, die eine komplexe Medienverwaltung benötigen. Das Tool unterstützt auch die Verbesserung der Ladezeiten von Webseiten, was es für viele Nutzer attraktiv macht.
