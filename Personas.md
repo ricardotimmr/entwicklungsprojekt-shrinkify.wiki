@@ -38,7 +38,7 @@
 * Standort: Hamburg, Deutschland
 * Einkommen: 50.000 EUR pro Jahr
 * Family: Verheiratet, keine Kinder
-* Interessen: Fotografie, Reisen
+* Interessen: Fotografie, Elektro Musik
 
 
 
