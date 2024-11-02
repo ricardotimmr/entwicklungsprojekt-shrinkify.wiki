@@ -21,3 +21,8 @@
 * Einkommen: 65.000 EUR pro Jahr
 * Family: Ledig, lebt mit Partner zusammen
 * Interessen: True Crime Podcasts, liest gerne Fantasy Romane
+
+
+## Mögliche Problemstellung
+Jonas Weber, der erfahrene Projektleiter bei Pixel & Code Technologies, und Lara Fischer, die kreative Creative Director bei MediaFlare, arbeiten gemeinsam an der Entwicklung einer neuen Website für MediaFlare. Lara ist dafür verantwortlich, sicherzustellen, dass die Website die visuelle Identität und die kreativen Anforderungen von MediaFlare widerspiegelt. Sie benötigt einen reibungslosen Prozess, um große Mediendateien effizient und ohne technische Schwierigkeiten hochzuladen. Jonas übernimmt die technische Umsetzung und muss eine robuste Website entwickeln, die die hohen Ansprüche von MediaFlare an Performance und Benutzerfreundlichkeit erfüllt.
+Die von Lara und ihrem Team hochgeladenen großen Dateien belasten das CMS und verlangsamen dessen Performance erheblich. Dies führt zu Speicherproblemen und verlängerten Ladezeiten, was nicht nur die Effizienz des Arbeitsablaufs einschränkt, sondern auch die Nutzererfahrung der Website beeinträchtigt. Jonas steht vor der Herausforderung, manuell Lösungen zur Komprimierung zu implementieren und zu überwachen, was zusätzliche Zeit und Ressourcen erfordert.
