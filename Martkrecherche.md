@@ -9,6 +9,7 @@ Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. 
 
 ### TinyPNG
 TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es ist besonders benutzerfreundlich und richtet sich an Nutzer, die eine einfache Lösung zur Bildkompression suchen, ohne sich mit technischen Details auseinandersetzen zu müssen. Obwohl die Funktionen für Administratoren begrenzt sind, spricht TinyPNG eine ähnliche Zielgruppe an, da es auch technisch weniger versierte Nutzer bedient.
+<img width="1728" alt="Bildschirmfoto 2024-11-02 um 10 35 25" src="https://github.com/user-attachments/assets/aef99868-0d06-4b38-b361-62f8aaa22362">
 
 ### Kraken.io
 Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für Bilder. Es lässt sich in verschiedene CMS-Plattformen integrieren und bietet eine API zur Automatisierung von Prozessen. Die Unterstützung für Video- und Audioformate ist jedoch begrenzt, was Kraken.io in seiner Vielseitigkeit einschränkt.
