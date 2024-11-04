@@ -9,6 +9,7 @@ Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. 
   <img src="https://github.com/user-attachments/assets/98aef19a-018b-40dd-b801-22ad979356c0" width="300" />
   <img src="https://github.com/user-attachments/assets/2057b310-fd76-4c88-b991-978b03ce0b7e" width="300" />
 </p>
+<img width="1386" alt="Screenshot 2024-11-04 at 12 46 14" src="https://github.com/user-attachments/assets/01dd7305-0552-46ce-b9a6-4f9be17036c1">
 
 **Pro:**
 - viele Optionen Assets einzufügen (image search google, web adress, dropbox)
@@ -28,6 +29,7 @@ TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es i
 <p align="center">
   <img src="https://github.com/user-attachments/assets/77130ed7-b25c-41d8-9132-fccb812b8f63" width="300" />
 </p>
+<img width="1279" alt="Screenshot 2024-11-04 at 12 46 45" src="https://github.com/user-attachments/assets/6173553a-4e59-42bb-802a-385e5077d820">
 
 **Pro:**
 - mehrere Uploadmöglichkeiten (dropbox etc.)
@@ -48,6 +50,7 @@ Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für 
   <img src="https://github.com/user-attachments/assets/47957e5e-4da0-4545-b4a4-aec28bb9e432" width="300" />
   <img src="https://github.com/user-attachments/assets/6507d20d-7106-461d-a297-5d12eb0d9f23" width="300" />
 </p>
+<img width="1207" alt="Screenshot 2024-11-04 at 12 47 00" src="https://github.com/user-attachments/assets/b23e9102-1bdd-4eb2-b474-cc95532d5294">
 
 
 **Pro:**
