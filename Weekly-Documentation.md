@@ -1,7 +1,15 @@
-## Openspace 1 - 14.10.2024
+## Openspace 4 - 04.11.2024
+* Überarbeitung der Concept Map und der User Flows (Ergänzung Upload Möglichkeiten, Umbenennung Kunde)
+* Proof of Concepts als Tabelle darstellen
+* Marktrecherche Pro/Kontra ergänzt
+* Persona erstellen
+* Erstellung der Weekly Documentation
 
-* Brainstorming für das Projektthema 
-* Festlegung auf das vorgegebene Thema
+## Openspace 3 - 28.10.2024
+
+* Concept Map und User Flows überarbeitet (Guthaben Konzept)
+* Ausarbeitung des Exposés (Proof of Concept)
+* Markrecherche
 
 ## Openspace 2 - 21.10.2024
 
@@ -9,15 +17,8 @@
 * User Flows modelliert
 * Grober Entwurf des Exposés
 
-## Openspace 3 - 28.10.2024
+## Openspace 1 - 14.10.2024
 
-* Concept Map und User Flows überarbeitet
-* Ausarbeitung des Exposés (Proof of Concept)
-* Markrecherche
+* Brainstorming für das Projektthema 
+* Festlegung auf das vorgegebene Thema
 
-## Openspace 4 - 04.11.2024
-* Überarbeitung der Concept Map und der User Flows
-* Proof of Concepts als Tabelle darstellen
-* Marktrecherche Pro/Kontra ergänzt
-* Persona erstellen
-* Erstellung der Weekly Documentation
