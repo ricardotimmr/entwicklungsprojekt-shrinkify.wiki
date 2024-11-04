@@ -5,11 +5,9 @@ Die Marktanalyse zeigt, dass Shrinkify in einem wettbewerbsintensiven Umfeld fü
 ### Cloudinary
 Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. Die Plattform ermöglicht nicht nur automatische Kompression und Auflösungsanpassungen, sondern optimiert auch das Streaming von Videos. Aufgrund ihrer Vielseitigkeit und Funktionalitäten wird Cloudinary häufig von großen Unternehmen genutzt, die eine komplexe Medienverwaltung benötigen. Das Tool unterstützt auch die Verbesserung der Ladezeiten von Webseiten, was es für viele Nutzer attraktiv macht.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 32 28" src="https://github.com/user-attachments/assets/a590a75c-a192-4f96-86ed-066c170c1a86">
-**Pro:**
-![IMG_6636](https:
+![IMG_6636](https://github.com/user-attachments/assets/98aef19a-018b-40dd-b801-22ad979356c0)
 ![IMG_6635](https://github.com/user-attachments/assets/2057b310-fd76-4c88-b991-978b03ce0b7e)
-//github.com/user-attachments/assets/98aef19a-018b-40dd-b801-22ad979356c0)
-
+**Pro:**
 - viele Optionen Assets einzufügen (image search google, web adress, dropbox)
 - Media Library
 - Bildbearbeitung
