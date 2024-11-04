@@ -7,7 +7,7 @@ Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. 
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 32 28" src="https://github.com/user-attachments/assets/a590a75c-a192-4f96-86ed-066c170c1a86">
 <p align="center">
   <img src="https://github.com/user-attachments/assets/98aef19a-018b-40dd-b801-22ad979356c0" width="300" />
-  <img src="https://github.com/user-attachments/assets/2057b310-fd76-4c88-b991-978b03ce0b7e" width="300" />
+  <img src="https://github.com/user-attachments/assets/b98b7a26-17a9-42d7-bca5-f85e68762f5e" width="300" />
 </p>
 
 **Pro:**
