@@ -1,5 +1,6 @@
 ### Jonas Weber
-<img width="400" alt="Bildschirmfoto 2024-11-02 um 11 45 52" src="https://github.com/user-attachments/assets/7c69f163-480e-41da-b975-1b571d301713">
+<img width="400" alt="Bildschirmfoto 2024-11-04 um 12 36 18" src="https://github.com/user-attachments/assets/47a7599f-d910-4ada-9372-f89d280249ec">
+
 
 * Name: Jonas Weber
 * Alter: 38 Jahre
@@ -13,7 +14,8 @@
 * Interessen: Rennrad fahren, Gartenarbeit an freien Wochenenden
 
 ### Lara Fischer
-<img width="113" alt="Bildschirmfoto 2024-11-02 um 11 45 52" src="https://github.com/user-attachments/assets/2373a242-a74c-4d43-91c6-79e100c7b500">
+<img width="400" alt="Bildschirmfoto 2024-11-04 um 12 36 09" src="https://github.com/user-attachments/assets/14deaa98-1dbe-43da-bc4a-5e92e823bc08">
+
 
 * Name: Lara Fischer
 * Alter: 27 Jahre
@@ -27,7 +29,8 @@
 * Interessen: True Crime Podcasts, liest gerne Fantasy Romane
 
 ### Max Müller
-<img width="132" alt="Bildschirmfoto 2024-11-02 um 11 58 01" src="https://github.com/user-attachments/assets/99039950-501c-4f78-bb2c-1ae82393c79a">
+<img width="400" alt="Bildschirmfoto 2024-11-04 um 12 36 27" src="https://github.com/user-attachments/assets/9f700998-9816-4a06-bb16-f5865ffbab34">
+
 
 * Name: Max Müller
 * Alter: 30 Jahre
