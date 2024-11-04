@@ -9,6 +9,7 @@ Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. 
   <img src="https://github.com/user-attachments/assets/98aef19a-018b-40dd-b801-22ad979356c0" width="300" />
   <img src="https://github.com/user-attachments/assets/2057b310-fd76-4c88-b991-978b03ce0b7e" width="300" />
 </p>
+
 **Pro:**
 - viele Optionen Assets einzufügen (image search google, web adress, dropbox)
 - Media Library
