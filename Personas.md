@@ -1,5 +1,5 @@
 ### Jonas Weber
-<img width="132" alt="Bildschirmfoto 2024-11-02 um 11 58 10" src="https://github.com/user-attachments/assets/c4889469-bc5b-4648-8f6b-62ae42b2461a">
+![Design ohne Titel](https://github.com/user-attachments/assets/7c69f163-480e-41da-b975-1b571d301713)
 
 * Name: Jonas Weber
 * Alter: 38 Jahre
