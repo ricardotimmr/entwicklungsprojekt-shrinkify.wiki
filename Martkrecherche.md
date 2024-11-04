@@ -6,7 +6,8 @@ Die Marktanalyse zeigt, dass Shrinkify in einem wettbewerbsintensiven Umfeld fü
 Cloudinary bietet eine umfassende Lösung für das Management von Medienassets. Die Plattform ermöglicht nicht nur automatische Kompression und Auflösungsanpassungen, sondern optimiert auch das Streaming von Videos. Aufgrund ihrer Vielseitigkeit und Funktionalitäten wird Cloudinary häufig von großen Unternehmen genutzt, die eine komplexe Medienverwaltung benötigen. Das Tool unterstützt auch die Verbesserung der Ladezeiten von Webseiten, was es für viele Nutzer attraktiv macht.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 32 28" src="https://github.com/user-attachments/assets/a590a75c-a192-4f96-86ed-066c170c1a86">
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/77130ed7-b25c-41d8-9132-fccb812b8f63" width="300" />
+  <img src="https://github.com/user-attachments/assets/98aef19a-018b-40dd-b801-22ad979356c0" width="300" />
+  <img src="https://github.com/user-attachments/assets/2057b310-fd76-4c88-b991-978b03ce0b7e" width="300" />
 </p>
 
 **Pro:**
@@ -25,8 +26,7 @@ TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es i
 <img width="1728" alt="Bildschirmfoto 2024-11-02 um 10 35 25" src="https://github.com/user-attachments/assets/aef99868-0d06-4b38-b361-62f8aaa22362">
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/dc29bb3b-0275-482a-9adb-361f819656d4" width="300" />
-  <img src="https://github.com/user-attachments/assets/f8e80120-db4b-467a-afc5-97d4df2ce153" width="300" />
+  <img src="https://github.com/user-attachments/assets/77130ed7-b25c-41d8-9132-fccb812b8f63" width="300" />
 </p>
 
 **Pro:**
@@ -43,6 +43,12 @@ TinyPNG fokussiert sich auf die Bildoptimierung für PNG- und JPEG-Formate. Es i
 ### Kraken.io
 Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für Bilder. Es lässt sich in verschiedene CMS-Plattformen integrieren und bietet eine API zur Automatisierung von Prozessen. Die Unterstützung für Video- und Audioformate ist jedoch begrenzt, was Kraken.io in seiner Vielseitigkeit einschränkt.
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 34 06" src="https://github.com/user-attachments/assets/72eab46b-603f-4368-b274-931d2262f877">
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5d6ceb8f-cb03-4a5c-951c-dbd0cc530b09" width="300" />
+  <img src="https://github.com/user-attachments/assets/fa9821ce-43bc-49d3-9c13-3f56b09febe0" width="300" />
+</p>
+
 **Pro:**
 - Verschiedene Upload Möglichkeiten (Dropbox, ZIP etc.)
 - Resizing 
