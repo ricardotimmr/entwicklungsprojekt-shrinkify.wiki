@@ -45,9 +45,10 @@ Kraken.io bietet sowohl verlustfreie als auch verlustbehaftete Kompression für 
 <img width="1470" alt="Bildschirmfoto 2024-11-02 um 10 34 06" src="https://github.com/user-attachments/assets/72eab46b-603f-4368-b274-931d2262f877">
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5d6ceb8f-cb03-4a5c-951c-dbd0cc530b09" width="300" />
-  <img src="https://github.com/user-attachments/assets/fa9821ce-43bc-49d3-9c13-3f56b09febe0" width="300" />
+  <img src="https://github.com/user-attachments/assets/47957e5e-4da0-4545-b4a4-aec28bb9e432" width="300" />
+  <img src="https://github.com/user-attachments/assets/6507d20d-7106-461d-a297-5d12eb0d9f23" width="300" />
 </p>
+
 
 **Pro:**
 - Verschiedene Upload Möglichkeiten (Dropbox, ZIP etc.)
