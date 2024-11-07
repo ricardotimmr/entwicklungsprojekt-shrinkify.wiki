@@ -18,7 +18,7 @@ Content-Manager sind CMS-Administratoren oder IT-Mitarbeiter, die für das Datei
 | Priorität | Herausforderung                              | Beschreibung                                                                                  |
 |-----------|----------------------------------------------|-----------------------------------------------------------------------------------------------|
 | 1         | Umgang mit großen Dateien                   | Sicherstellen, dass große Dateien schnell und ohne Verzögerungen verarbeitet werden können.   |
-| 2         | Intuitiver Upload-Prozess                   | Einen benutzerfreundlichen Upload-Prozess entwickeln, der auch für unerfahrene Nutzer geeignet ist. |
+| 2         | Intuitiver Upload-Prozess                   | Einen Upload-Prozess entwickeln, der auch für unerfahrene Nutzer geeignet ist. |
 | 3         | Sicherheitsanforderungen                    | Schutz vor unautorisiertem Zugriff durch sichere Links und Implementierung eines Dateiprüfungssystems. |
 | 4         | Skalierbarkeit und Parallelverarbeitung     | Gewährleisten, dass das System bei gleichzeitiger Nutzung mehrerer Asset-Owner stabil bleibt.|
 | 5         | Performance bei starker Auslastung          | Sicherstellen, dass die Leistung auch bei hoher Auslastung nicht beeinträchtigt wird.         |
