@@ -1,3 +1,10 @@
+## Audit 1 - 11.11.2024
+* Überarbeitung der PoCs (Unterherausforderungen erstellt, spezifiziert)
+* Kanban Board erstellt
+* Milestones erstellt 
+* erste Issues geplant
+* Video aufgenommen
+
 ## Openspace 4 - 04.11.2024
 * Überarbeitung der Concept Map und der User Flows (Ergänzung Upload Möglichkeiten, Umbenennung Kunde)
 * Proof of Concepts als Tabelle darstellen
