@@ -14,7 +14,7 @@ Asset-Owner von Shrinkify sind Unternehmen oder Einzelpersonen, die regelmäßig
 
 Content-Manager sind CMS-Administratoren oder IT-Mitarbeiter, die für das Datei-Management zuständig sind. Sie definieren die Komprimierungseinstellungen, legen also fest, wie stark Dateien komprimiert werden und welche Formate und Auflösungen zulässig sind. Zusätzlich überwachen sie die Nutzerkontingente, indem sie Limits für Dateigrößen und Upload-Volumen setzen, um Speicherressourcen effizient zu verwalten. Admins erstellen und verwalten personalisierte Upload-Links mit voreingestellten Komprimierungs- und Upload-Parametern, die auch zeitlich begrenzt oder wiederverwendbar sein können. Bei technischen Problemen erhalten sie automatische Benachrichtigungen und leisten bei Bedarf Support, um sicherzustellen, dass der Upload-Prozess reibungslos verläuft.
 
-## Proof of Concepts -> in Tabelle umformen
+## Proof of Concepts
 | Priorität | Herausforderung                              | Beschreibung                                                                                  |
 |-----------|----------------------------------------------|-----------------------------------------------------------------------------------------------|
 | 1         | Umgang mit großen Dateien                   | Sicherstellen, dass große Dateien schnell und ohne Verzögerungen verarbeitet werden können.   |
