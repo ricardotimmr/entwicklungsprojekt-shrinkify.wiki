@@ -70,31 +70,7 @@ Die Dateigröße muss durch intelligente Algorithmen deutlich reduziert werden, 
 
 ### Fehlerkriterien  
 - Dateien sind nach der Komprimierung beschädigt oder können nicht mehr geöffnet werden.  
-- Reduktion der Dateigröße bleibt deutlich unter den Erwartungen (z. B. < 10%).  
-
----
-
-## 4. Fortschrittsanzeige für Upload und Optimierung.
-### Herausforderung und Lösung  
-Eine Fortschrittsanzeige sorgt für Transparenz und eine bessere Nutzererfahrung, insbesondere bei großen Dateien. Die Implementierung erfolgt durch Echtzeit-Feedback via Websockets oder REST-APIs, um den aktuellen Status des Uploads und der Optimierung anzuzeigen.  
-
-### Wichtige Akteure  
-- **Asset-Owner:** Erwartet, jederzeit den Status des Prozesses einsehen zu können.  
-- **Content-Manager:** Möchte sicherstellen, dass der Service eine hohe Nutzerfreundlichkeit bietet.  
-
-### Was wird benötigt?  
-- **Technologien:**  
-  - **Frontend:** Progress Bars mit React, Angular oder Vue.js.  
-  - **Backend:** WebSocket-Implementierungen wie Socket.IO oder STOMP.  
-  - **APIs:** REST-API-Endpunkte für Statusabfragen.  
-
-### Erfolgskriterien  
-- Fortschrittsanzeige reagiert in Echtzeit auf Änderungen des Prozessstatus.  
-- Nutzer können erkennen, wie viel Zeit der Vorgang noch ungefähr benötigt.  
-
-### Fehlerkriterien  
-- Fortschrittsanzeige bleibt hängen oder liefert keine Updates.  
-- Statusinformationen sind ungenau oder falsch.  
+- Reduktion der Dateigröße bleibt deutlich unter den Erwartungen (z. B. < 10%).   
 
 ---
 
