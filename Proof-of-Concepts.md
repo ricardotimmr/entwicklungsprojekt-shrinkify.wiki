@@ -70,35 +70,11 @@ Die Dateigröße muss durch intelligente Algorithmen deutlich reduziert werden, 
 
 ### Fehlerkriterien  
 - Dateien sind nach der Komprimierung beschädigt oder können nicht mehr geöffnet werden.  
-- Reduktion der Dateigröße bleibt deutlich unter den Erwartungen (z. B. < 10%).   
+- Reduktion der Dateigröße bleibt deutlich unter den Erwartungen (z. B. < 10%).     
 
 ---
 
-## 5. Drag-and-Drop-Funktionalität für komfortablen Datei-Upload.
-### Herausforderung und Lösung  
-Die Drag-and-Drop-Funktion ermöglicht es Nutzern, Dateien intuitiv hochzuladen, ohne komplizierte Formulare ausfüllen zu müssen. Die Implementierung umfasst eine benutzerfreundliche Oberfläche, die visuelles Feedback liefert, sobald Dateien hinzugefügt werden.  
-
-### Wichtige Akteure  
-- **Asset-Owner:** Möchte Dateien mit minimalem Aufwand hochladen.  
-- **Content-Manager:** Erwartet eine einfache Bedienbarkeit für alle Nutzergruppen.  
-
-### Was wird benötigt?  
-- **Technologien:**  
-  - **Frontend:** React DnD, HTML5 Drag-and-Drop-API.  
-  - **Backend:** Node.js für Datei-Uploads.  
-  - **Cloud-Dienste:** Firebase Storage oder AWS S3 für Dateispeicherung.  
-
-### Erfolgskriterien  
-- Dateien können durch Drag-and-Drop schnell und problemlos hochgeladen werden.  
-- Visuelles Feedback signalisiert erfolgreiches Hinzufügen von Dateien.  
-
-### Fehlerkriterien  
-- Drag-and-Drop-Funktionalität funktioniert nicht auf bestimmten Browsern.  
-- Falsches Feedback wird angezeigt, z. B. bei unzulässigen Dateiformaten.  
-
----
-
-## 6. Fortschrittsanzeige für Upload und Optimierung.
+## 4. Fortschrittsanzeige für Upload und Optimierung.
 ### Herausforderung und Lösung  
 Das Fehlen einer Fortschrittsanzeige kann zu einer schlechten Nutzererfahrung führen, besonders bei längeren Uploads. Eine visuelle Anzeige gibt dem Nutzer eine Vorstellung davon, wie lange der Upload oder die Optimierung noch dauert, was zu einer besseren Wahrnehmung des Prozesses führt und Ungewissheit reduziert.
 
@@ -122,7 +98,7 @@ Das Fehlen einer Fortschrittsanzeige kann zu einer schlechten Nutzererfahrung f�
 
 ---
 
-## 7. Drag-and-Drop-Funktionalität für komfortablen Datei-Upload.
+## 5. Drag-and-Drop-Funktionalität für komfortablen Datei-Upload.
 ### Herausforderung und Lösung  
 Eine benutzerfreundliche Drag-and-Drop-Oberfläche ermöglicht es Nutzern, Dateien schnell und einfach per Ziehen und Ablegen hochzuladen. Dies verbessert die User Experience und reduziert die Notwendigkeit für komplizierte Datei-Auswahldialoge.
 
@@ -146,7 +122,7 @@ Eine benutzerfreundliche Drag-and-Drop-Oberfläche ermöglicht es Nutzern, Datei
 
 ---
 
-## 8. Unterstützung alternativer Upload-Quellen (z. B. OneDrive, Dropbox).
+## 6. Unterstützung alternativer Upload-Quellen (z. B. OneDrive, Dropbox).
 ### Herausforderung und Lösung  
 Um die Flexibilität zu erhöhen, soll der Service auch das Hochladen von Dateien aus Cloud-Diensten wie OneDrive oder Dropbox ermöglichen. Dies erspart Nutzern das manuelle Herunterladen von Dateien auf ihren Computer und ermöglicht einen nahtlosen Upload aus bereits genutzten Diensten.
 
@@ -170,7 +146,7 @@ Um die Flexibilität zu erhöhen, soll der Service auch das Hochladen von Dateie
 
 ---
 
-## 9. Benachrichtigung mit Downloadoption an Asset-Owner senden.
+## 7. Benachrichtigung mit Downloadoption an Asset-Owner senden.
 ### Herausforderung und Lösung  
 Da Uploads und Optimierungen eine Weile dauern können, möchten Asset-Owner informiert werden, wenn ihre Dateien zur Verfügung stehen. Eine E-Mail-Benachrichtigung mit einem Download-Link ermöglicht es ihnen, zu einem späteren Zeitpunkt auf ihre optimierten Dateien zuzugreifen.
 
@@ -194,7 +170,7 @@ Da Uploads und Optimierungen eine Weile dauern können, möchten Asset-Owner inf
 
 ---
 
-## 10. Zeitlich begrenzte, verschlüsselte Upload- und Download-Links.
+## 8. Zeitlich begrenzte, verschlüsselte Upload- und Download-Links.
 ### Herausforderung und Lösung  
 Um die Sicherheit der hochgeladenen Dateien zu gewährleisten, sollen die Links für Uploads und Downloads nur eine begrenzte Gültigkeit haben und verschlüsselt werden. Dies schützt die Daten vor unbefugtem Zugriff und stellt sicher, dass die Links nur während eines festgelegten Zeitraums genutzt werden können.
 
@@ -218,7 +194,7 @@ Um die Sicherheit der hochgeladenen Dateien zu gewährleisten, sollen die Links 
 
 ---
 
-## 11. Authentifizierung der Nutzer ohne Login über sichere Links.
+## 9. Authentifizierung der Nutzer ohne Login über sichere Links.
 ### Herausforderung und Lösung  
 Um den Prozess für Asset-Owner so einfach wie möglich zu gestalten, soll auf ein Login verzichtet werden. Stattdessen erhalten sie einen sicheren Link, der eine Authentifizierung ermöglicht. Dies vereinfacht den Zugang, ohne dass der Asset-Owner mehrere Anmeldeschritte durchführen muss.
 
@@ -242,7 +218,7 @@ Um den Prozess für Asset-Owner so einfach wie möglich zu gestalten, soll auf e
 
 ---
 
-## 12. Klare Zugriffsbeschränkungen basierend auf Nutzerrollen.
+## 10. Klare Zugriffsbeschränkungen basierend auf Nutzerrollen.
 ### Herausforderung und Lösung  
 Zugriff auf bestimmte Funktionen oder Daten soll je nach Nutzerrolle eingeschränkt werden. So können Content-Manager umfassenderen Zugriff auf Daten erhalten, während Asset-Owner nur auf ihre eigenen Dateien zugreifen können.
 
@@ -266,7 +242,7 @@ Zugriff auf bestimmte Funktionen oder Daten soll je nach Nutzerrolle eingeschrä
 
 ---
 
-## 13. Erweiterte Sicherheitsfunktionen für Admins und Content-Manager.
+## 11. Erweiterte Sicherheitsfunktionen für Admins und Content-Manager.
 ### Herausforderung und Lösung  
 Um sensible Daten zu schützen, benötigen Content-Manager und Admins erweiterte Sicherheitsfunktionen. Dazu gehören eine Zwei-Faktor-Authentifizierung und das Monitoring von verdächtigen Aktivitäten.
 
