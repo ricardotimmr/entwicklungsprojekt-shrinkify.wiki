@@ -1,4 +1,4 @@
-## Openspace 6 - 02.12.2024
+## Openspace 7 - 02.12.2024
 * POCs ausgearbeitet
 * ADRs ausgearbeitet
 * Design Asset Owner Seite überarbeitet (Dateien Anzeige und Warteliste)
