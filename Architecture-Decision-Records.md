@@ -16,22 +16,77 @@
 - TailwindCSS
 
 ## ADR: Backend
-**Problemfelder:**
-**Entscheidungen:**
+**Problemfelder:** Skalierbarkeit, Performance, Sicherheit und einfache Integration von Cloud-Diensten und APIs
+
+**Entscheidungen:** 
+- Welche Programmiersprache und Frameworks verwenden?
+- Entscheidung zur Verwendung von Microservices oder Monolithen
+- Verwendung von APIs und Services für Cloud-Storage
+- Datenbankwahl
+
 **Mögliche Technologien:**
+- NestJS
+- Node.js
+- Express.js
+- FastAPI
+- Django
+- Spring Boot
+- Ruby on Rails
+- APS.NET Core
+- Go
 
 ## ADR: Konvertierungstechnologie
-**Problemfelder:**
+**Problemfelder:** Effiziente Komprimierung, Qualitätssicherung und hohe Performance
+
 **Entscheidungen:**
+- Optimierungstechnologien
+- Entscheidung zu den Konvertierungsbibliotheken
+- Überlegungen zur Skalierung der Konvertierungsprozesse bei hohem Traffic
+
 **Mögliche Technologien:**
+- libreoffice
+- ImageMagick
+- FFmpeg
+- Pillow
+- Algorithms
+- Sharp
+- Custom Compression
+- HandBrake
+- Ghostscript
 
 ## ADR: Containertechnologie
-**Problemfelder:**
+**Problemfelder:** Skalierbarkeit, Portabilität, einfache Bereitstellung/Verwaltung
+
 **Entscheidungen:**
+- Entscheidung zur Bereitstellung
+- Welche Container-technologie wird verwendet?
+- Skalierbarkeit durch Clustering und Auto-Scaling
+
 **Mögliche Technologien:**
+- Docker
+- Kubernetes
+- OpenShift
+- Helm
+- Podman
+- Docker Compose
 
 ## ADR: Sicherheit
-**Problemfelder:**
+**Problemfelder:** Schutz der Benutzerdaten, Sicherstellung der Integrität der Dateien, Absicherung der Infrastruktur
+
 **Entscheidungen:**
+- Implementierung der Verschlüsselung (z.B. TLS für Übertragung)
+- Authentifizierung und Autorisierung (OAuth, API-Keys)
+- Durchführung von Penetrationtests
+- Schutz der API-Endpunkte vor Angriffen (z.b. Rate-Limiting, Input-Validierung)
+- Absicherung der Konvertierungsprozesse gegen bösartige Dateien
+
 **Mögliche Technologien:**
+- LetsEncrypt
+- Hashing Libraries (bcrypt, Argon2)
+- Rate Limiting (Redis, NGINX)
+- HSTS (HTTP Strict Transport Security)
+- OAuth & OpenId Connect
+- JWT (JSON Web Tokens)
+- Content Security Policy (CSP)
+- HTTPS (TLS/SSL)
 
