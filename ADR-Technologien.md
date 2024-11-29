@@ -97,3 +97,7 @@
 - Fortschrittsanzeigen müssen selbst implementiert werden. TailwindCSS kann verwendet werden, um diese visuell ansprechend zu gestalten.
 
 -> Reines Styling Tool, kann man evtl. noch als Erweiterung implementieren, aber für unsere Logik eher weniger geeignet.
+
+
+
+**Mias und ChatGPTs Empfehlung:** Vue.js (nach ChatGPT in Kombi mit TailwindCSS)
