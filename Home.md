@@ -135,4 +135,8 @@ Für Fragen oder Support wende dich bitte an das Entwicklungsteam:
 
 - **Projektleiter**: Christian Noss  
   [Projektseite - Christian Noss](https://cnoss.github.io/entwicklungsprojekt/)
+- **Entwicklungsteam Mitglieder:**
+> [Mia Henrichsmeyer](https://github.com/miahenri)
+> [Cosmia Zink](https://github.com/cosimazink)
+> [Ricardo Timm](https://github.com/ricardotimmr)
 
