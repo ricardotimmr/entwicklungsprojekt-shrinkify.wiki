@@ -108,3 +108,137 @@
 ***
 
 ## Backend
+### Node.js
+
+#### Positiv:
+- Open Source, Weit verbreitet, unterstützt von einer großen Entwickler-Community
+- Node.js eignet sich gut für Echtzeitanwendungen, was von Vorteil ist, wenn schnelle Status-Updates für Uploads oder Komprimierungen nötig sind
+- Node.js für I/O-intensive Anwendungen wie Datei-Uploads und -Downloads sehr leistungsstark
+- Unterstützt die einfache Integration von APIs und Cloud-Services (z. B. AWS, Google Cloud Storage)
+- Bibliotheken: Große Auswahl an Bibliotheken wie multer (für Datei-Uploads) oder shortid/nanoid (für personalisierte Links)
+- Sehr gute Integration mit Frontend-Technologien wie Vue.js und React
+
+#### Negativ:
+- Kann bei CPU-intensiven Aufgaben wie komplexen Komprimierungsprozessen an Grenzen stoßen.
+- Für größere Anwendungen muss zusätzliche Infrastruktur für Lastverteilung eingerichtet werden (z. B. über Cluster oder Load-Balancer).
+
+-> Node.js ist eine hervorragende Wahl für Shrinkify, besonders wenn Performance und Echtzeit-Updates im Fokus stehen. Die große Community und Bibliotheken ermöglichen eine einfache Umsetzung der Datei-Handling-Anforderungen. Bei besonders intensiven Komprimierungen sollte jedoch die CPU-Belastung überwacht werden.
+
+### Express.js
+#### Positiv:
+- Flexible, minimalistische Struktur
+- Unterstützt leicht erweiterbare Middleware-Module für spezifische Anforderungen wie Authentifizierung, Datei-Uploads und Logging
+- In Kombination mit multer sehr effektiv für Datei-Uploads und -Downloads
+- Erlaubt einfache Erstellung von personalisierten Links mit Middleware
+- Nahtlose Integration mit Vue.js und React
+
+#### Negativ:
+- Manuelle Konfiguration, Viele Features wie Sicherheit und Skalierbarkeit müssen explizit eingerichtet werden.
+- Express bietet keine vordefinierten Strukturen, was bei größeren Projekten zu Inkonsistenzen führen kann.
+
+-> Express.js ist eine gute Wahl, wenn eine flexible und leichtgewichtige Lösung gesucht wird, die auf Node.js basiert. Es bietet alle notwendigen Tools für das Datei-Handling und personalisierte Links. Es erfordert jedoch mehr Entwicklungsaufwand im Vergleich zu Frameworks mit stärker vordefinierten Strukturen wie NestJS.
+
+### NestJS
+#### Positiv:
+- Bietet eine klare Struktur, die für größere Projekte nützlich ist (wie groß ist Shrinkify in diesem Zusammenhang?)
+- Enthält Funktionen für Authentifizierung, Routing und Skalierbarkeit von Anfang an
+- Unterstützt TypeScript vollständig, was die Zusammenarbeit mit modernen Frontend-Technologien erleichtert
+- Datei-Handling: Unterstützt alle Node.js-Bibliotheken wie multer und nanoid zur einfachen Umsetzung von Datei-Uploads und personalisierten Links
+
+#### Negativ:
+- Komplexer als Express.js und erfordert ein gutes Verständnis von TypeScript und Dependency Injection
+- Für kleinere Anwendungen könnte NestJS überdimensioniert sein, großer Overheadprojektor
+
+-> NestJS ist ideal, wenn Skalierbarkeit und eine saubere Architektur Priorität haben. Für Shrinkify ganz gute Lösung, aber eigentlich gemacht für Anwendungen, die mit der Zeit wachsen sollen
+
+### FastAPI
+#### Positiv:
+- Hohe Performance: Sehr schnelle Verarbeitung dank Asynchronous Python (ASGI).
+- Weniger Code nötig, leicht zu lesen und zu schreiben.
+- Datei-Handling: Unterstützt Datei-Uploads und personalisierte Links über Python-Bibliotheken wie fastapi-upload und uuid.
+- Unterstützt Microservice-Architekturen durch einfache Integration mit Docker und Kubernetes.
+
+#### Negativ:
+- Kleineres Ökosystem im Vergleich zu Node.js.
+- Die Integration mit JavaScript-Frontends erfordert zusätzliche Anpassungen, da es weniger nativ auf diese abgestimmt ist.
+
+-> FastAPI eignet sich gut für APIs mit hohen Performance-Anforderungen. Für Shrinkify eher nicht so die perfekte Lösung. Allerdings könnte die Integration mit JavaScript-Frameworks wie Vue.js zusätzlichen Aufwand bedeuten. Außerdem besser geeignet, wenn Entwickler schon Erfahrung mit Python haben.
+
+
+***
+Überarbeitung noch weiter nötig
+
+### Django
+#### Positiv:
+- **All-in-One-Framework**: Enthält alles, was für Entwicklung, Sicherheit und Skalierbarkeit nötig ist.
+- **Admin-Panel**: Integriertes Admin-Interface für die Verwaltung der Links und Benutzer.
+- **Datei-Handling**: Unterstützt Datei-Uploads und Speicherung durch Bibliotheken wie django-storage.
+- **Sicherheit**: Django legt starken Fokus auf Sicherheit (z. B. CSRF-Schutz).
+
+#### Negativ:
+- **Performance**: Nicht so schnell wie Node.js oder FastAPI bei Echtzeitanwendungen.
+- **Monolithisch**: Weniger flexibel für Microservice-Architekturen.
+- **Kompatibilität**: Die Integration mit modernen Frontends wie Vue.js oder React kann komplexer sein.
+
+#### Fazit:
+Django ist eine solide Wahl, wenn Sicherheit und eine strukturierte Entwicklung im Vordergrund stehen. Für Shrinkify könnte es aufgrund des monolithischen Ansatzes und der potenziellen Performance-Einschränkungen weniger geeignet sein.
+
+---
+
+### Spring Boot
+
+#### Positiv:
+- **Skalierbarkeit**: Hervorragend für große, skalierbare Anwendungen geeignet.
+- **Performance**: Bietet eine starke Grundlage für performante Backends.
+- **Sicherheit**: Sehr robuste Sicherheitsfeatures (OAuth2, JWT).
+- **Datei-Handling**: Unterstützt Datei-Uploads durch Java-Bibliotheken wie Apache Commons FileUpload.
+
+#### Negativ:
+- **Komplexität**: Höhere Lernkurve, insbesondere wenn keine Java-Erfahrung vorhanden ist.
+- **Overhead**: Könnte für ein mittelgroßes Projekt wie Shrinkify zu schwergewichtig sein.
+
+#### Fazit:
+Spring Boot ist eine gute Wahl für Anwendungen, die höchste Sicherheits- und Skalierbarkeitsanforderungen haben. Für Shrinkify könnte es aufgrund der Komplexität und des Entwicklungsaufwands weniger passend sein.
+
+---
+
+### Ruby on Rails
+
+#### Positiv:
+- **Schneller Entwicklungsstart**: "Convention over Configuration" reduziert den initialen Aufwand.
+- **Eingebaute Funktionen**: Unterstützt Datei-Handling und personalisierte Links mit Bibliotheken wie Active Storage.
+- **Community**: Große Community und viele vorgefertigte Lösungen.
+
+#### Negativ:
+- **Performance**: Nicht so schnell wie Node.js oder FastAPI.
+- **Verbreitung**: Rückläufige Nutzung im Vergleich zu anderen Frameworks.
+
+#### Fazit:
+Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und klaren Anforderungen. Für Shrinkify könnte die Performance jedoch ein Problem darstellen, insbesondere bei datenintensiven Prozessen wie der Bildkomprimierung.
+
+---
+
+### Go
+
+#### Positiv:
+- **Hohe Performance**: Hervorragend für datenintensive Aufgaben wie Bildkomprimierung.
+- **Concurrency**: Go-Routinen erleichtern parallele Verarbeitung.
+- **Sicherheit**: Statische Typisierung und geringer Fehleranteil.
+
+#### Negativ:
+- **Lernkurve**: Erfordert Einarbeitung, wenn das Team keine Erfahrung mit Go hat.
+- **Community**: Kleinere Community im Vergleich zu Node.js oder Python.
+
+#### Fazit:
+Go könnte eine ausgezeichnete Wahl für Shrinkify sein, wenn Performance bei der Bildkomprimierung oberste Priorität hat. Die Integration mit Frontend-Frameworks erfordert jedoch zusätzlichen Aufwand.
+
+---
+
+## Empfehlung für Shrinkify
+Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Kombination bietet:
+- **Gute Performance** für Datei-Handling und Komprimierung.
+- **Einfache Integration** mit modernen Frontends wie Vue.js oder React.
+- **Vielfältige Bibliotheken** für personalisierte Links und Fortschrittsanzeigen.
+
+Falls Performance oberste Priorität hat und das Team bereit ist, in neue Technologien zu investieren, könnte **Go** eine alternative Wahl sein.
+
