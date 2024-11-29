@@ -242,3 +242,111 @@ Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Komb
 
 Falls Performance oberste Priorität hat und das Team bereit ist, in neue Technologien zu investieren, könnte **Go** eine alternative Wahl sein.
 
+# Konvertierungstechnologien
+---
+## LibreOffice
+Positiv
+- Open Source
+- Unterstützt eine Vielzahl von Dateiformaten (z.B. DOCX, PDF, ODT)
+- Kann durch Befehlszeilenoperationen automatisiert werden, ideal für Server-Umgebungen
+- Geeignet für die Komprimierung und Konvertierung von Office-Dokumenten
+
+Negativ
+- Hauptsächlich für Office-Dokumente geeignet, für andere Dateitypen weniger relevant
+- Erfordert Installation und Konfiguration auf dem Server
+
+---
+## ImageMagick
+
+Positiv
+- Open Source
+- Leistungsstark für Bildverarbeitung und -komprimierung
+- Unterstützt zahlreiche Bildformate und Transparenz
+- Ermöglicht detaillierte Einstellmöglichkeiten zur Bildkomprimierung und -konvertierung
+
+Negativ
+- Performance könnte bei sehr großen Bildverarbeitungsanfragen optimiert werden
+- Komplexe Befehlszeilenoperationen erfordern eine gewisse Einarbeitungszeit
+
+---
+## FFmpeg
+
+Positiv
+- Open Source
+- Breite Unterstützung für Audio- und Videodateien
+- Sehr leistungsfähig bei der Komprimierung und Konvertierung von Medieninhalten
+- Automatisierbar durch Skripte
+
+Negativ
+- Vielseitigkeit erfordert detaillierte Kenntnisse zur richtigen Nutzung
+- Komplexe Befehle und Optionen können anfangs schwierig zu verstehen sein
+
+---
+## Pillow
+
+Positiv
+- Open Source
+- In Python geschrieben und gut geeignet für Bildverarbeitung in Python-Projekten
+- Einfach zu benutzen in Python-Anwendungen und gut dokumentiert
+- Kann Bilder komprimieren, zuschneiden und in andere Formate umwandeln
+
+Negativ
+- Nur für Bildverarbeitung
+- Nicht so leistungsstark wie spezialisierte Bildkomprimierungstools
+
+---
+## Sharp
+
+Positiv
+- Open Source
+- Sehr schnelles Bildverarbeitungstool für Node.js
+- Effizient in der Speicher- und CPU-Nutzung
+- Unterstützt gängige Bildoperationen, einschließlich Komprimierung und Transformation
+
+Negativ
+- Architekturabhängige Installation kann Plattformprobleme verursachen
+- Erfordert Kenntnisse in Node.js
+
+---
+## Custom Compression
+
+Positiv
+- Höchstmaß an Flexibilität und Anpassbarkeit
+- Ermöglicht spezialisierte Lösungen für spezifische Dateitypen oder -anforderungen
+- Möglichkeit zur Integration von Algorithmen zur optimalen Komprimierung abhängig von den Dateieigenschaften
+
+Negativ
+- Erfordert hohes Fachwissen und Entwicklungsressourcen
+- Möglicherweise komplex in Entwicklung und Wartung
+
+---
+## HandBrake
+
+Positiv
+- Open Source
+- Spezialisiert auf Video-Transcodierung und Komprimierung
+- Unterstützt zahlreiche Videoformate und bietet viele erweiterte Optionen zur Kodierung
+
+Negativ
+- Fokussiert ausschließlich auf Video, für andere Dateitypen weniger geeignet
+- Nicht für Echtzeit-Videoverarbeitung optimiert
+
+---
+## Ghostscript
+
+Positiv
+- Open Source
+- Geeignet für die Konvertierung und Komprimierung von PDFs
+- Unterstützt eine Vielzahl von PostScript- und PDF-Dateien
+
+Negativ
+- Fokussiert auf druckbezogene Dateitypen
+- Konfiguration und Nutzung können komplex sein
+
+---
+## Empfehlung für Shrinkify
+
+Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
+
+- ImageMagick: Für allgemeine Bildverarbeitung und -komprimierung auf einer Vielzahl von Formaten.
+- Sharp: Ideal für eine JavaScript/Node.js-Umgebung aufgrund seiner Geschwindigkeit und Effizienz.
