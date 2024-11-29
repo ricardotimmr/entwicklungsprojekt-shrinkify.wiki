@@ -247,94 +247,94 @@ Falls Performance oberste Priorität hat und das Team bereit ist, in neue Techno
 # Konvertierungstechnologien
 
 ## LibreOffice
-###Positiv
+### Positiv
 - Open Source
 - Unterstützt eine Vielzahl von Dateiformaten (z.B. DOCX, PDF, ODT)
 - Kann durch Befehlszeilenoperationen automatisiert werden, ideal für Server-Umgebungen
 - Geeignet für die Komprimierung und Konvertierung von Office-Dokumenten
 
-###Negativ
+### Negativ
 - Hauptsächlich für Office-Dokumente geeignet, für andere Dateitypen weniger relevant
 - Erfordert Installation und Konfiguration auf dem Server
 
 ## ImageMagick
 
-###Positiv
+### Positiv
 - Open Source
 - Leistungsstark für Bildverarbeitung und -komprimierung
 - Unterstützt zahlreiche Bildformate und Transparenz
 - Ermöglicht detaillierte Einstellmöglichkeiten zur Bildkomprimierung und -konvertierung
 
-###Negativ
+### Negativ
 - Performance könnte bei sehr großen Bildverarbeitungsanfragen optimiert werden
 - Komplexe Befehlszeilenoperationen erfordern eine gewisse Einarbeitungszeit
 
 ## FFmpeg
 
-###Positiv
+### Positiv
 - Open Source
 - Breite Unterstützung für Audio- und Videodateien
 - Sehr leistungsfähig bei der Komprimierung und Konvertierung von Medieninhalten
 - Automatisierbar durch Skripte
 
-###Negativ
+### Negativ
 - Vielseitigkeit erfordert detaillierte Kenntnisse zur richtigen Nutzung
 - Komplexe Befehle und Optionen können anfangs schwierig zu verstehen sein
 
 ## Pillow
 
-###Positiv
+### Positiv
 - Open Source
 - In Python geschrieben und gut geeignet für Bildverarbeitung in Python-Projekten
 - Einfach zu benutzen in Python-Anwendungen und gut dokumentiert
 - Kann Bilder komprimieren, zuschneiden und in andere Formate umwandeln
 
-###Negativ
+### Negativ
 - Nur für Bildverarbeitung
 - Nicht so leistungsstark wie spezialisierte Bildkomprimierungstools
 
 ## Sharp
 
-###Positiv
+### Positiv
 - Open Source
 - Sehr schnelles Bildverarbeitungstool für Node.js
 - Effizient in der Speicher- und CPU-Nutzung
 - Unterstützt gängige Bildoperationen, einschließlich Komprimierung und Transformation
 
-###Negativ
+### Negativ
 - Architekturabhängige Installation kann Plattformprobleme verursachen
 - Erfordert Kenntnisse in Node.js
 
 ## Custom Compression
 
-###Positiv
+### Positiv
 - Höchstmaß an Flexibilität und Anpassbarkeit
 - Ermöglicht spezialisierte Lösungen für spezifische Dateitypen oder -anforderungen
 - Möglichkeit zur Integration von Algorithmen zur optimalen Komprimierung abhängig von den Dateieigenschaften
 
-###Negativ
+### Negativ
 - Erfordert hohes Fachwissen und Entwicklungsressourcen
 - Möglicherweise komplex in Entwicklung und Wartung
 
 ## HandBrake
 
-###Positiv
+### Positiv
 - Open Source
 - Spezialisiert auf Video-Transcodierung und Komprimierung
 - Unterstützt zahlreiche Videoformate und bietet viele erweiterte Optionen zur Kodierung
 
-###Negativ
+### Negativ
 - Fokussiert ausschließlich auf Video, für andere Dateitypen weniger geeignet
 - Nicht für Echtzeit-Videoverarbeitung optimiert
 
 ## Ghostscript
 
-###Positiv
+### Positiv
 - Open Source
 - Geeignet für die Konvertierung und Komprimierung von PDFs
 - Unterstützt eine Vielzahl von PostScript- und PDF-Dateien
 
-###Negativ
+### Negativ
 - Fokussiert auf druckbezogene Dateitypen
 - Konfiguration und Nutzung können komplex sein
 
@@ -348,69 +348,69 @@ Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
 # Containerisierungstechnologien
 ## Docker
 
-###Positiv
+### Positiv
 - Open Source und weit verbreitet 
 - Ermöglicht schnelles und effizientes Erstellen, Bereitstellen und Ausführen von Anwendungen in Containern
 - Große Community und umfangreiche Dokumentation
 - Unterstützt verschiedene Entwicklungsumgebungen und erleichtert die Konsistenz über verschiedene Umgebungen hinweg
 
-###Negativ
+### Negativ
 - Erfordert zusätzliche Tools wie Docker Compose oder Kubernetes für die Verwaltung komplexer Anwendungen
 - Sicherheitsbedenken bezüglich Container-Isolation im Vergleich zu schwergewichtigeren VMs 
 
 ## OpenShift
 
-###Positiv
+### Positiv
 - Bietet eine erweiterte Container-Plattform auf Basis von Kubernetes
 - Integrierte Entwicklerwerkzeuge und DevOps-Workflows 
 - Sicherheitsfeatures und Compliance-Tools auf Unternehmensebene
 - Unterstützt kontinuierliche Integration und Bereitstellung (CI/CD) 
 
-###Negativ
+### Negativ
 - Höhere Komplexität und Lernkurve im Vergleich zu Docker allein
 - Kann für kleinere Projekte wie Shrinkify überdimensioniert sein
 
 ## Kubernetes
 
-Positiv
+### Positiv
 - Open Source und der De-facto-Standard für Container-Orchestrierung
 - Bietet leistungsstarke Funktionen für das Management von groß angelegten verteilten Anwendungen
 - Ermöglicht Automatisierung von Bereitstellungen, Skalierung und Betrieb von Anwendungskonfigurationen
 
-###Negativ
+### Negativ
 - Komplexer und steiler Lernprozess erforderlich 
 - Benötigt zusätzliche Werkzeuge (z.B. Helm) für Benutzerfreundlichkeit und Verwalten von Konfigurationen
 
 ## Helm
 
-###Positiv
+### Positiv
 - Open Source und als "Paketmanager für Kubernetes" bekannt
 - Vereinfacht die Verwaltung von Kubernetes-Anwendungen mittels vorkonfigurierter Charts
 - Unterstützt Versionierung, Wiederverwendbarkeit von Paketen und einfache Rollbacks
 
-###Negativ
+### Negativ
 - Abhängigkeit von der Verwendung von Kubernetes
 - Kann für kleinere Projekte zusätzlichen Overhead verursachen
 
 ## Podman
 
-###Positiv
+### Positiv
 - Open Source, kompatibel mit Docker-CLI, jedoch ohne Daemon
 - Besser geeignete Sicherheit durch "Rootless" Container, was die Isolation verbessert
 - Bietet die Möglichkeit zur Erzeugung und Verwaltung von Container-Pods
 
-###Negativ
+### Negativ
 - Kleinere Community und weniger Unterstützung als Docker
 - Migration von bestehenden Docker-Setups könnte zu Komplikationen führen
 
 ## Docker Compose
 
-###Positiv
+### Positiv
 - Open Source und Erweiterung zu Docker, ideal für das Management von Multi-Container-Anwendungen
 - Einfacher YAML-basierter Syntax für das Erstellen und Starten von Anwendungen
 - Unterstützt eine einfache Migration von Anwendungsumgebungen
 
-###Negativ
+### Negativ
 - Begrenzung auf Umgebungen, die Docker verwenden
 - Im Vergleich zu Kubernetes weniger leistungsstark in groß angelegten Orchestrierungen
 
