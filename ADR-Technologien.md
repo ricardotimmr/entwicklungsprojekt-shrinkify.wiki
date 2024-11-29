@@ -242,8 +242,10 @@ Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Komb
 
 Falls Performance oberste Priorität hat und das Team bereit ist, in neue Technologien zu investieren, könnte **Go** eine alternative Wahl sein.
 
-# Konvertierungstechnologien
 ---
+
+# Konvertierungstechnologien
+
 ## LibreOffice
 Positiv
 - Open Source
@@ -255,7 +257,6 @@ Negativ
 - Hauptsächlich für Office-Dokumente geeignet, für andere Dateitypen weniger relevant
 - Erfordert Installation und Konfiguration auf dem Server
 
----
 ## ImageMagick
 
 Positiv
@@ -268,7 +269,6 @@ Negativ
 - Performance könnte bei sehr großen Bildverarbeitungsanfragen optimiert werden
 - Komplexe Befehlszeilenoperationen erfordern eine gewisse Einarbeitungszeit
 
----
 ## FFmpeg
 
 Positiv
@@ -281,7 +281,6 @@ Negativ
 - Vielseitigkeit erfordert detaillierte Kenntnisse zur richtigen Nutzung
 - Komplexe Befehle und Optionen können anfangs schwierig zu verstehen sein
 
----
 ## Pillow
 
 Positiv
@@ -294,7 +293,6 @@ Negativ
 - Nur für Bildverarbeitung
 - Nicht so leistungsstark wie spezialisierte Bildkomprimierungstools
 
----
 ## Sharp
 
 Positiv
@@ -307,7 +305,6 @@ Negativ
 - Architekturabhängige Installation kann Plattformprobleme verursachen
 - Erfordert Kenntnisse in Node.js
 
----
 ## Custom Compression
 
 Positiv
@@ -319,7 +316,6 @@ Negativ
 - Erfordert hohes Fachwissen und Entwicklungsressourcen
 - Möglicherweise komplex in Entwicklung und Wartung
 
----
 ## HandBrake
 
 Positiv
@@ -331,7 +327,6 @@ Negativ
 - Fokussiert ausschließlich auf Video, für andere Dateitypen weniger geeignet
 - Nicht für Echtzeit-Videoverarbeitung optimiert
 
----
 ## Ghostscript
 
 Positiv
@@ -343,7 +338,6 @@ Negativ
 - Fokussiert auf druckbezogene Dateitypen
 - Konfiguration und Nutzung können komplex sein
 
----
 ## Empfehlung für Shrinkify
 
 Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
