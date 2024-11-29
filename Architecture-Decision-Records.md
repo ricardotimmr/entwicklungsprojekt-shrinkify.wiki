@@ -1,4 +1,4 @@
-## ADR: Frontend
+## Frontend
 **Problemfelder:** Benutzerfreundlichkeit, Interaktivität, Reaktionsfähigkeit, Performance
 
 **Entscheidungen:**
@@ -15,7 +15,7 @@
 - Svelte
 - TailwindCSS
 
-## ADR: Backend
+## Backend
 **Problemfelder:** Skalierbarkeit, Performance, Sicherheit und einfache Integration von Cloud-Diensten und APIs
 
 **Entscheidungen:** 
@@ -35,7 +35,7 @@
 - APS.NET Core
 - Go
 
-## ADR: Konvertierungstechnologie
+## Konvertierungstechnologie
 **Problemfelder:** Effiziente Komprimierung, Qualitätssicherung und hohe Performance
 
 **Entscheidungen:**
@@ -54,7 +54,7 @@
 - HandBrake
 - Ghostscript
 
-## ADR: Containertechnologie
+## Containertechnologie
 **Problemfelder:** Skalierbarkeit, Portabilität, einfache Bereitstellung/Verwaltung
 
 **Entscheidungen:**
@@ -70,7 +70,7 @@
 - Podman
 - Docker Compose
 
-## ADR: Sicherheit
+## Sicherheit
 **Problemfelder:** Schutz der Benutzerdaten, Sicherstellung der Integrität der Dateien, Absicherung der Infrastruktur
 
 **Entscheidungen:**
