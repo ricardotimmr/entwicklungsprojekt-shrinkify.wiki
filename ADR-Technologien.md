@@ -1,5 +1,6 @@
 # Frontend
 ## Vue.js
+### Positiv:
 + Open Source
 + gut für Einsteiger, einfach zu lernen
 + Modularität, gut für Wiederverwendbarkeit
@@ -8,13 +9,14 @@
 + Sehr gute Unterstützung der Fortschrittsanzeige durch die Möglichkeit, reaktive Fortschrittsbalken zu implementieren, die den Status live aktualisieren
 + Vue.js ist extrem flexibel und eignet sich hervorragend für die Umsetzung deines individuellen Designs, da es keine strikten Vorgaben für das Styling hat
 
-
+### Negativ:
 - Skalierbarkeit (bei großen Anwendungen oft schwierig zu verwalten)
 - nicht so umfangreich wie z.B. React, wird nicht von großer Tech-Firma unterstützt
 
 -> Für Shrinkify geeignet, je nachdem wie viele Tools benötigt werden evtl. beste Lösung, weil einfach zu erlernen
 
 ## React.js
+### Positiv:
 + Open Source
 + weltverbreitet
 + flexibel verwendbar mit unterschiedlichsten Tools
@@ -30,6 +32,7 @@
 -> Gut geeignet für Shrinkify, funktioniert gut in Kombination mit anderen Tools. SetUp müsste man sich nochmal genauer anschauen, ob React genug Tools hat die Vue.js deutlich voraus sind, sonst Mühe evtl. nicht wert.
 
 ## Angular
+### Positiv:
 + Open Source
 + All-In-One-Lösung (vollwertiges Framework, Tools für Routing, HTTP-Anfragen und State-Management)
 + MVVM Struktur
