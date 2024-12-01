@@ -90,3 +90,5 @@
 - Content Security Policy (CSP)
 - HTTPS (TLS/SSL)
 
+![EP - Architecture Decision Records](https://github.com/user-attachments/assets/4ce22ee7-a15d-42df-9e72-105fc1b4227e)
+
