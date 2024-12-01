@@ -1,6 +1,6 @@
 # Frontend
 ## Vue.js
-### Positiv:
+**Positiv:**
 + Open Source
 + gut für Einsteiger, einfach zu lernen
 + Modularität, gut für Wiederverwendbarkeit
@@ -9,14 +9,14 @@
 + Sehr gute Unterstützung der Fortschrittsanzeige durch die Möglichkeit, reaktive Fortschrittsbalken zu implementieren, die den Status live aktualisieren
 + Vue.js ist extrem flexibel und eignet sich hervorragend für die Umsetzung deines individuellen Designs, da es keine strikten Vorgaben für das Styling hat
 
-### Negativ:
+**Negativ:**
 - Skalierbarkeit (bei großen Anwendungen oft schwierig zu verwalten)
 - nicht so umfangreich wie z.B. React, wird nicht von großer Tech-Firma unterstützt
 
 -> Für Shrinkify geeignet, je nachdem wie viele Tools benötigt werden evtl. beste Lösung, weil einfach zu erlernen
 
 ## React.js
-### Positiv:
+**Positiv:**
 + Open Source
 + weltverbreitet
 + flexibel verwendbar mit unterschiedlichsten Tools
@@ -26,22 +26,22 @@
 + Fortschrittsbalken können durch die State-Management-Fähigkeiten von React einfach implementiert werden, z. B. mit react-progress-bar
 + React ist sehr flexibel, sodass du dein eigenes Design problemlos umsetzen kannst. Frameworks wie Styled Components oder TailwindCSS können hier gut integriert werden
 
-### Negativ:
+**Negativ:**
 - Boilerplate, erfordert oft viel SetUp Code 
 - Performance-Overhead, manchmal unnötig komplex bei kleineren Anwendungen
 
 -> Gut geeignet für Shrinkify, funktioniert gut in Kombination mit anderen Tools. SetUp müsste man sich nochmal genauer anschauen, ob React genug Tools hat die Vue.js deutlich voraus sind, sonst Mühe evtl. nicht wert.
 
 ## Angular
-### Positiv:
-+ Open Source
-+ All-In-One-Lösung (vollwertiges Framework, Tools für Routing, HTTP-Anfragen und State-Management)
-+ MVVM Struktur
-+ wird von Google unterstützt, solide Entwicklerbasis
-+ Angular unterstützt Drag-and-Drop-Uploads mit Bibliotheken wie ngx-dropzone. Allerdings ist die Einrichtung und Integration in Angular etwas komplexer als bei Vue oder React
-+ Direkte Downloads können über Angular Services und HTTP-Module umgesetzt werden
+**Positiv:**
+- Open Source
+- All-In-One-Lösung (vollwertiges Framework, Tools für Routing, HTTP-Anfragen und State-Management)
+- MVVM Struktur
+- wird von Google unterstützt, solide Entwicklerbasis
+- Angular unterstützt Drag-and-Drop-Uploads mit Bibliotheken wie ngx-dropzone. Allerdings ist die Einrichtung und Integration in Angular etwas komplexer als bei Vue oder React
+- Direkte Downloads können über Angular Services und HTTP-Module umgesetzt werden
 
-### Negativ:
+**Negativ:**
 - Komplex, schwieriger zu erlernen als Vue.js und React
 - relativ groß, kann sich auf Performance auswirken
 - teilweise veraltet
@@ -51,12 +51,12 @@
 -> Für Shrinkify eher schlecht geeignet. Schwieriger zu erlernen als obere Lösungen, teilweise veraltet und Performance wegen Komplexität nicht gegeben.
 
 ## Bootstrap
-### Positiv:
-+ Open Source
-+ gut geeignet für Responsive Design durch eingebautes Grid-System
-+ einfach zu erlernen, weit verbreitet
+**Positiv:**
+- Open Source
+- gut geeignet für Responsive Design durch eingebautes Grid-System
+- einfach zu erlernen, weit verbreitet
 
-### Negativ:
+**Negativ:**
 - nicht sehr flexibel, Designs sehen oft ähnlich aus -> nicht gut geeignet für innovative Designs
 - kann mehr CSS Code als notwendig erzeugen (durch Nicht-Nutzung von bestehenden Lösungen)
 - mit CSS Flexbox und CSS Grid eher unflexibel
@@ -68,15 +68,15 @@
 -> Nicht für Shrinkify geeignet. Design steht bereits, nicht ganz klar, ob das mit dieser Lösung umsetzbar ist.
 
 ## Svelte
-### Positiv:
-+ Open Source
-+ Keine Laufzeit Probleme, wird direkt in optimiertes JavaScript kompiliert
-+ Einfach (minimaler Boilerplate Code, einfache Syntax)
-+ Fortschrittsanzeigen können mit reaktiven Variablen in Svelte sehr elegant umgesetzt werden
-+ Svelte ist extrem flexibel und lässt sich hervorragend an individuelle Designs anpassen, ohne dass unnötiger Ballast mitkommt
-+ Svelte bietet keine integrierten Lösungen, aber durch Bibliotheken wie svelte-file-dropzone kannst du Drag-and-Drop-Uploads umsetzen
+**Positiv:**
+- Open Source
+- Keine Laufzeit Probleme, wird direkt in optimiertes JavaScript kompiliert
+- Einfach (minimaler Boilerplate Code, einfache Syntax)
+- Fortschrittsanzeigen können mit reaktiven Variablen in Svelte sehr elegant umgesetzt werden
+- Svelte ist extrem flexibel und lässt sich hervorragend an individuelle Designs anpassen, ohne dass unnötiger Ballast mitkommt
+- Svelte bietet keine integrierten Lösungen, aber durch Bibliotheken wie svelte-file-dropzone kannst du Drag-and-Drop-Uploads umsetzen
 
-### Negativ:
+**Negativ:**
 - kleineres Ökosystem (weniger Community Support als z.B React oder Vue.js), nicht so viele Entwickler mit Erfahrung
 - einige Tools nicht so ausgereift wie bei anderen Tools
 - Direkte Downloads sind möglich, erfordern aber die Verwendung von Fetch oder Axios ohne direkte Unterstützung
@@ -84,12 +84,12 @@
 -> Okay für Shrinkify, aber mehr auch nicht. Kann nicht mit Technologien wie Vue.js oder React mithalten, die besser Umsetzungen für das Drag and Drop und den Download anbieten.
 
 ## TailwindCSS
-### Positiv:
-+ Open Source
-+ entwickelt komplett individuelle Benutzeroberfläche (Utility-First Ansatz), gut geeignet für Responsive Design
-+ Erlaubt schnellen Zugriff auf CSS-Klassen
+**Positiv:**
+- Open Source
+- entwickelt komplett individuelle Benutzeroberfläche (Utility-First Ansatz), gut geeignet für Responsive Design
+- Erlaubt schnellen Zugriff auf CSS-Klassen
 
-### Negativ:
+**Negativ:**
 - Entwickler müssen sich an Utility-First Ansatz gewöhnen
 - Durch Klassenbasiertes Design evtl. unübersichtliches HTML
 - TailwindCSS ist ein reines Styling-Framework und bietet keine direkte Funktionalität für Datei-Uploads. Es kann aber genutzt werden, um die Optik der Upload-Felder zu gestalten.
@@ -110,7 +110,7 @@
 ## Backend
 ### Node.js
 
-#### Positiv:
+**Positiv:**
 - Open Source, Weit verbreitet, unterstützt von einer großen Entwickler-Community
 - Node.js eignet sich gut für Echtzeitanwendungen, was von Vorteil ist, wenn schnelle Status-Updates für Uploads oder Komprimierungen nötig sind
 - Node.js für I/O-intensive Anwendungen wie Datei-Uploads und -Downloads sehr leistungsstark
@@ -118,47 +118,47 @@
 - Bibliotheken: Große Auswahl an Bibliotheken wie multer (für Datei-Uploads) oder shortid/nanoid (für personalisierte Links)
 - Sehr gute Integration mit Frontend-Technologien wie Vue.js und React
 
-#### Negativ:
+**Negativ:**
 - Kann bei CPU-intensiven Aufgaben wie komplexen Komprimierungsprozessen an Grenzen stoßen.
 - Für größere Anwendungen muss zusätzliche Infrastruktur für Lastverteilung eingerichtet werden (z. B. über Cluster oder Load-Balancer).
 
 -> Node.js ist eine hervorragende Wahl für Shrinkify, besonders wenn Performance und Echtzeit-Updates im Fokus stehen. Die große Community und Bibliotheken ermöglichen eine einfache Umsetzung der Datei-Handling-Anforderungen. Bei besonders intensiven Komprimierungen sollte jedoch die CPU-Belastung überwacht werden.
 
 ### Express.js
-#### Positiv:
+**Positiv:**
 - Flexible, minimalistische Struktur
 - Unterstützt leicht erweiterbare Middleware-Module für spezifische Anforderungen wie Authentifizierung, Datei-Uploads und Logging
 - In Kombination mit multer sehr effektiv für Datei-Uploads und -Downloads
 - Erlaubt einfache Erstellung von personalisierten Links mit Middleware
 - Nahtlose Integration mit Vue.js und React
 
-#### Negativ:
+**Negativ:**
 - Manuelle Konfiguration, Viele Features wie Sicherheit und Skalierbarkeit müssen explizit eingerichtet werden.
 - Express bietet keine vordefinierten Strukturen, was bei größeren Projekten zu Inkonsistenzen führen kann.
 
 -> Express.js ist eine gute Wahl, wenn eine flexible und leichtgewichtige Lösung gesucht wird, die auf Node.js basiert. Es bietet alle notwendigen Tools für das Datei-Handling und personalisierte Links. Es erfordert jedoch mehr Entwicklungsaufwand im Vergleich zu Frameworks mit stärker vordefinierten Strukturen wie NestJS.
 
 ### NestJS
-#### Positiv:
+**Positiv:**
 - Bietet eine klare Struktur, die für größere Projekte nützlich ist (wie groß ist Shrinkify in diesem Zusammenhang?)
 - Enthält Funktionen für Authentifizierung, Routing und Skalierbarkeit von Anfang an
 - Unterstützt TypeScript vollständig, was die Zusammenarbeit mit modernen Frontend-Technologien erleichtert
 - Datei-Handling: Unterstützt alle Node.js-Bibliotheken wie multer und nanoid zur einfachen Umsetzung von Datei-Uploads und personalisierten Links
 
-#### Negativ:
+**Negativ:**
 - Komplexer als Express.js und erfordert ein gutes Verständnis von TypeScript und Dependency Injection
 - Für kleinere Anwendungen könnte NestJS überdimensioniert sein, großer Overheadprojektor
 
 -> NestJS ist ideal, wenn Skalierbarkeit und eine saubere Architektur Priorität haben. Für Shrinkify ganz gute Lösung, aber eigentlich gemacht für Anwendungen, die mit der Zeit wachsen sollen
 
 ### FastAPI
-#### Positiv:
+**Positiv:**
 - Hohe Performance: Sehr schnelle Verarbeitung dank Asynchronous Python (ASGI).
 - Weniger Code nötig, leicht zu lesen und zu schreiben.
 - Datei-Handling: Unterstützt Datei-Uploads und personalisierte Links über Python-Bibliotheken wie fastapi-upload und uuid.
 - Unterstützt Microservice-Architekturen durch einfache Integration mit Docker und Kubernetes.
 
-#### Negativ:
+**Negativ:**
 - Kleineres Ökosystem im Vergleich zu Node.js.
 - Die Integration mit JavaScript-Frontends erfordert zusätzliche Anpassungen, da es weniger nativ auf diese abgestimmt ist.
 
@@ -169,13 +169,13 @@
 Überarbeitung noch weiter nötig
 
 ### Django
-#### Positiv:
+**Positiv:**
 - **All-in-One-Framework**: Enthält alles, was für Entwicklung, Sicherheit und Skalierbarkeit nötig ist.
 - **Admin-Panel**: Integriertes Admin-Interface für die Verwaltung der Links und Benutzer.
 - **Datei-Handling**: Unterstützt Datei-Uploads und Speicherung durch Bibliotheken wie django-storage.
 - **Sicherheit**: Django legt starken Fokus auf Sicherheit (z. B. CSRF-Schutz).
 
-#### Negativ:
+**Negativ:**
 - **Performance**: Nicht so schnell wie Node.js oder FastAPI bei Echtzeitanwendungen.
 - **Monolithisch**: Weniger flexibel für Microservice-Architekturen.
 - **Kompatibilität**: Die Integration mit modernen Frontends wie Vue.js oder React kann komplexer sein.
@@ -187,13 +187,13 @@ Django ist eine solide Wahl, wenn Sicherheit und eine strukturierte Entwicklung 
 
 ### Spring Boot
 
-#### Positiv:
+**Positiv:**
 - **Skalierbarkeit**: Hervorragend für große, skalierbare Anwendungen geeignet.
 - **Performance**: Bietet eine starke Grundlage für performante Backends.
 - **Sicherheit**: Sehr robuste Sicherheitsfeatures (OAuth2, JWT).
 - **Datei-Handling**: Unterstützt Datei-Uploads durch Java-Bibliotheken wie Apache Commons FileUpload.
 
-#### Negativ:
+**Negativ:**
 - **Komplexität**: Höhere Lernkurve, insbesondere wenn keine Java-Erfahrung vorhanden ist.
 - **Overhead**: Könnte für ein mittelgroßes Projekt wie Shrinkify zu schwergewichtig sein.
 
@@ -204,12 +204,12 @@ Spring Boot ist eine gute Wahl für Anwendungen, die höchste Sicherheits- und S
 
 ### Ruby on Rails
 
-#### Positiv:
+**Positiv:**
 - **Schneller Entwicklungsstart**: "Convention over Configuration" reduziert den initialen Aufwand.
 - **Eingebaute Funktionen**: Unterstützt Datei-Handling und personalisierte Links mit Bibliotheken wie Active Storage.
 - **Community**: Große Community und viele vorgefertigte Lösungen.
 
-#### Negativ:
+**Negativ:**
 - **Performance**: Nicht so schnell wie Node.js oder FastAPI.
 - **Verbreitung**: Rückläufige Nutzung im Vergleich zu anderen Frameworks.
 
@@ -220,12 +220,12 @@ Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und kla
 
 ### Go
 
-#### Positiv:
+**Positiv:**
 - **Hohe Performance**: Hervorragend für datenintensive Aufgaben wie Bildkomprimierung.
 - **Concurrency**: Go-Routinen erleichtern parallele Verarbeitung.
 - **Sicherheit**: Statische Typisierung und geringer Fehleranteil.
 
-#### Negativ:
+**Negativ:**
 - **Lernkurve**: Erfordert Einarbeitung, wenn das Team keine Erfahrung mit Go hat.
 - **Community**: Kleinere Community im Vergleich zu Node.js oder Python.
 
@@ -247,94 +247,94 @@ Falls Performance oberste Priorität hat und das Team bereit ist, in neue Techno
 # Konvertierungstechnologien
 
 ## LibreOffice
-### Positiv
+**Positiv:**
 - Open Source
 - Unterstützt eine Vielzahl von Dateiformaten (z.B. DOCX, PDF, ODT)
 - Kann durch Befehlszeilenoperationen automatisiert werden, ideal für Server-Umgebungen
 - Geeignet für die Komprimierung und Konvertierung von Office-Dokumenten
 
-### Negativ
+**Negativ:**
 - Hauptsächlich für Office-Dokumente geeignet, für andere Dateitypen weniger relevant
 - Erfordert Installation und Konfiguration auf dem Server
 
 ## ImageMagick
 
-### Positiv
+**Positiv:**
 - Open Source
 - Leistungsstark für Bildverarbeitung und -komprimierung
 - Unterstützt zahlreiche Bildformate und Transparenz
 - Ermöglicht detaillierte Einstellmöglichkeiten zur Bildkomprimierung und -konvertierung
 
-### Negativ
+**Negativ:**
 - Performance könnte bei sehr großen Bildverarbeitungsanfragen optimiert werden
 - Komplexe Befehlszeilenoperationen erfordern eine gewisse Einarbeitungszeit
 
 ## FFmpeg
 
-### Positiv
+**Positiv:**
 - Open Source
 - Breite Unterstützung für Audio- und Videodateien
 - Sehr leistungsfähig bei der Komprimierung und Konvertierung von Medieninhalten
 - Automatisierbar durch Skripte
 
-### Negativ
+**Negativ:**
 - Vielseitigkeit erfordert detaillierte Kenntnisse zur richtigen Nutzung
 - Komplexe Befehle und Optionen können anfangs schwierig zu verstehen sein
 
 ## Pillow
 
-### Positiv
+**Positiv:**
 - Open Source
 - In Python geschrieben und gut geeignet für Bildverarbeitung in Python-Projekten
 - Einfach zu benutzen in Python-Anwendungen und gut dokumentiert
 - Kann Bilder komprimieren, zuschneiden und in andere Formate umwandeln
 
-### Negativ
+**Negativ:**
 - Nur für Bildverarbeitung
 - Nicht so leistungsstark wie spezialisierte Bildkomprimierungstools
 
 ## Sharp
 
-### Positiv
+**Positiv:**
 - Open Source
 - Sehr schnelles Bildverarbeitungstool für Node.js
 - Effizient in der Speicher- und CPU-Nutzung
 - Unterstützt gängige Bildoperationen, einschließlich Komprimierung und Transformation
 
-### Negativ
+**Negativ:**
 - Architekturabhängige Installation kann Plattformprobleme verursachen
 - Erfordert Kenntnisse in Node.js
 
 ## Custom Compression
 
-### Positiv
+**Positiv:**
 - Höchstmaß an Flexibilität und Anpassbarkeit
 - Ermöglicht spezialisierte Lösungen für spezifische Dateitypen oder -anforderungen
 - Möglichkeit zur Integration von Algorithmen zur optimalen Komprimierung abhängig von den Dateieigenschaften
 
-### Negativ
+**Negativ:**
 - Erfordert hohes Fachwissen und Entwicklungsressourcen
 - Möglicherweise komplex in Entwicklung und Wartung
 
 ## HandBrake
 
-### Positiv
+**Positiv:**
 - Open Source
 - Spezialisiert auf Video-Transcodierung und Komprimierung
 - Unterstützt zahlreiche Videoformate und bietet viele erweiterte Optionen zur Kodierung
 
-### Negativ
+**Negativ:**
 - Fokussiert ausschließlich auf Video, für andere Dateitypen weniger geeignet
 - Nicht für Echtzeit-Videoverarbeitung optimiert
 
 ## Ghostscript
 
-### Positiv
+**Positiv:**
 - Open Source
 - Geeignet für die Konvertierung und Komprimierung von PDFs
 - Unterstützt eine Vielzahl von PostScript- und PDF-Dateien
 
-### Negativ
+**Negativ:**
 - Fokussiert auf druckbezogene Dateitypen
 - Konfiguration und Nutzung können komplex sein
 
@@ -349,69 +349,69 @@ Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
 # Containerisierungstechnologien
 ## Docker
 
-### Positiv
+**Positiv:**
 - Open Source und weit verbreitet 
 - Ermöglicht schnelles und effizientes Erstellen, Bereitstellen und Ausführen von Anwendungen in Containern
 - Große Community und umfangreiche Dokumentation
 - Unterstützt verschiedene Entwicklungsumgebungen und erleichtert die Konsistenz über verschiedene Umgebungen hinweg
 
-### Negativ
+**Negativ:**
 - Erfordert zusätzliche Tools wie Docker Compose oder Kubernetes für die Verwaltung komplexer Anwendungen
 - Sicherheitsbedenken bezüglich Container-Isolation im Vergleich zu schwergewichtigeren VMs 
 
 ## OpenShift
 
-### Positiv
+**Positiv:**
 - Bietet eine erweiterte Container-Plattform auf Basis von Kubernetes
 - Integrierte Entwicklerwerkzeuge und DevOps-Workflows 
 - Sicherheitsfeatures und Compliance-Tools auf Unternehmensebene
 - Unterstützt kontinuierliche Integration und Bereitstellung (CI/CD) 
 
-### Negativ
+**Negativ:**
 - Höhere Komplexität und Lernkurve im Vergleich zu Docker allein
 - Kann für kleinere Projekte wie Shrinkify überdimensioniert sein
 
 ## Kubernetes
 
-### Positiv
+**Positiv:**
 - Open Source und der De-facto-Standard für Container-Orchestrierung
 - Bietet leistungsstarke Funktionen für das Management von groß angelegten verteilten Anwendungen
 - Ermöglicht Automatisierung von Bereitstellungen, Skalierung und Betrieb von Anwendungskonfigurationen
 
-### Negativ
+**Negativ:**
 - Komplexer und steiler Lernprozess erforderlich 
 - Benötigt zusätzliche Werkzeuge (z.B. Helm) für Benutzerfreundlichkeit und Verwalten von Konfigurationen
 
 ## Helm
 
-### Positiv
+**Positiv:**
 - Open Source und als "Paketmanager für Kubernetes" bekannt
 - Vereinfacht die Verwaltung von Kubernetes-Anwendungen mittels vorkonfigurierter Charts
 - Unterstützt Versionierung, Wiederverwendbarkeit von Paketen und einfache Rollbacks
 
-### Negativ
+**Negativ:**
 - Abhängigkeit von der Verwendung von Kubernetes
 - Kann für kleinere Projekte zusätzlichen Overhead verursachen
 
 ## Podman
 
-### Positiv
+**Positiv:**
 - Open Source, kompatibel mit Docker-CLI, jedoch ohne Daemon
 - Besser geeignete Sicherheit durch "Rootless" Container, was die Isolation verbessert
 - Bietet die Möglichkeit zur Erzeugung und Verwaltung von Container-Pods
 
-### Negativ
+**Negativ:**
 - Kleinere Community und weniger Unterstützung als Docker
 - Migration von bestehenden Docker-Setups könnte zu Komplikationen führen
 
 ## Docker Compose
 
-### Positiv
+**Positiv:**
 - Open Source und Erweiterung zu Docker, ideal für das Management von Multi-Container-Anwendungen
 - Einfacher YAML-basierter Syntax für das Erstellen und Starten von Anwendungen
 - Unterstützt eine einfache Migration von Anwendungsumgebungen
 
-### Negativ
+**Negativ:**
 - Begrenzung auf Umgebungen, die Docker verwenden
 - Im Vergleich zu Kubernetes weniger leistungsstark in groß angelegten Orchestrierungen
 
