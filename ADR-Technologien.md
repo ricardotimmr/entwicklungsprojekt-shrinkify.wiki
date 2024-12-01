@@ -345,6 +345,7 @@ Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
 - Sharp: Ideal für eine JavaScript/Node.js-Umgebung aufgrund seiner Geschwindigkeit und Effizienz.
 
 ---
+
 # Containerisierungstechnologien
 ## Docker
 
@@ -420,3 +421,127 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 - Docker + Docker Compose: Zusätzlich zur vorhandenen Erfahrung ermöglicht Docker Compose eine schnelle und unkomplizierte Verwaltung von Multi-Container-Anwendungen durch eine einfache Konfigurationsdatei. Es bietet eine konsistente Entwicklungs- und Testumgebung, die für unterschiedliche Umgebungen repliziert werden kann, und ist dabei ressourcenschonender als vollständige virtuelle Maschinen.
 - Kubernetes + Helm: Sollte Shrinkify eine Skalierung erfordern, bieten Kubernetes und Helm die leistungsstarken Orchestrierungs- und Verwaltungsmöglichkeiten, obwohl sich ein gewisser Lernaufwand ergibt.
+
+---
+
+
+# Sicherheit
+
+## Let’s Encrypt
+**Positiv:**
+- Open Source und kostenlos.
+- Automatisierte Zertifikatserstellung und -erneuerung.
+- Sehr weit verbreitet und zuverlässig.
+- Unterstützt gängige Webserver wie Apache und NGINX.
+- Fördert HTTPS-Nutzung, was Sicherheit und SEO-Ranking verbessert.
+
+**Negativ:**
+- Nur Domain-Validierung (DV); keine Extended Validation (EV).
+- Setzt Automatisierung voraus, was initiale Konfiguration erschweren kann.
+- Keine dedizierte Unterstützung für spezielle Anwendungsfälle oder interne Netzwerke.
+
+**-> Empfehlung:** Gut geeignet für Shrinkify, da es eine einfache und kostenfreie Methode ist, HTTPS zu integrieren.
+
+---
+
+## Hashing Libraries (bcrypt, Argon2)
+**Positiv:**
+- Bcrypt: Sicher gegen Rainbow-Table-Angriffe, einfach zu implementieren.
+- Argon2: Gewinner des Password Hashing Competitions, hohe Sicherheit gegen Side-Channel-Attacken.
+- Hohe Flexibilität in der Konfiguration (z. B. Salt-Länge, Iterationen).
+- Unterstützt von allen gängigen Programmiersprachen.
+
+**Negativ:**
+- Erhöhte Ressourcenbelastung bei hoher Iterationszahl.
+- Argon2 ist relativ neu und wird möglicherweise nicht von älteren Systemen unterstützt.
+- Erfordert zusätzliches Wissen zur optimalen Konfiguration.
+
+**-> Empfehlung:** Sehr geeignet für Shrinkify, insbesondere Argon2, da Sicherheit und Effizienz für Passwortschutz entscheidend sind.
+
+---
+
+## Rate Limiting (Redis, NGINX)
+**Positiv:**
+- Redis: Extrem schnell, unterstützt in-memory Datenhaltung.
+- NGINX: Eingebaute Rate-Limiting-Funktionalität, einfach zu konfigurieren.
+- Verhindert Brute-Force-Angriffe und schützt APIs vor Überlastung.
+- Flexibel einsetzbar für unterschiedliche Ratenbegrenzungen (IP-basiert, Benutzer-basiert).
+
+**Negativ:**
+- Redis: Zusätzlicher Ressourcenbedarf, wenn nicht ohnehin eingesetzt.
+- Komplexere Implementierung in Backend-Anwendungen.
+- Zusätzlicher Overhead bei NGINX-Rate-Limiting bei sehr hoher Last.
+
+**-> Empfehlung:** Redis ist sinnvoll für Anwendungen mit komplexeren Anforderungen, NGINX ist optimal für einfaches Rate Limiting.
+
+---
+
+## HSTS (HTTP Strict Transport Security)
+**Positiv:**
+- Erzwingt HTTPS für alle zukünftigen Anfragen, schützt vor Downgrade-Attacken.
+- Einfache Implementierung mit einem HTTP-Header.
+- Verbessert Sicherheit und Benutzervertrauen.
+
+**Negativ:**
+- Falsche Konfiguration kann Nutzer aussperren, wenn HTTPS nicht korrekt eingerichtet ist.
+- Cache-Busting ist nicht ohne weiteres möglich.
+
+**-> Empfehlung:** Unbedingt für Shrinkify nutzen, da es Sicherheitsrisiken wie Man-in-the-Middle-Angriffe minimiert.
+
+---
+
+## OAuth & OpenId Connect
+**Positiv:**
+- Standardisierte Protokolle für Authentifizierung und Autorisierung.
+- Ermöglicht Integration von Drittanbietern (z. B. Google, Microsoft).
+- Flexibel einsetzbar für Single Sign-On (SSO) und Zugriffskontrolle.
+
+**Negativ:**
+- Komplexe Implementierung, insbesondere bei Self-Hosting.
+- Erfordert zusätzliche Libraries und Services.
+- Sicherheitslücken bei falscher Konfiguration möglich.
+
+**-> Empfehlung:** Gut geeignet für Shrinkify, wenn Benutzerkonten und SSO benötigt werden.
+
+---
+
+## JWT (JSON Web Tokens)
+**Positiv:**
+- Leichtgewichtiges und sicheres Format für Token-basierte Authentifizierung.
+- Unterstützt rollenbasierte Zugriffskontrolle durch Claims.
+- Kann in Frontend und Backend einfach verwendet werden.
+- Plattformunabhängig.
+
+**Negativ:**
+- Token können kompromittiert werden, wenn nicht sicher gespeichert.
+- Kein automatischer Mechanismus zur Token-Widerrufung.
+
+**-> Empfehlung:** Sehr geeignet für Shrinkify, ideal für sessionlose Authentifizierung.
+
+---
+
+## Content Security Policy (CSP)
+**Positiv:**
+- Schützt vor Cross-Site Scripting (XSS) und anderen Code-Injection-Angriffen.
+- Konfigurierbar per HTTP-Header.
+- Unterstützt die Nutzung von sicheren Ressourcen (Whitelisting).
+
+**Negativ:**
+- Falsche Konfiguration kann legitime Inhalte blockieren.
+- Einarbeitung in komplexere Policies notwendig.
+
+**-> Empfehlung:** Für Shrinkify wichtig, da es den Schutz vor XSS erhöht.
+
+---
+
+## HTTPS (TLS/SSL)
+**Positiv:**
+- Verschlüsselt Datenübertragung, schützt vor Man-in-the-Middle-Angriffen.
+- Universell einsetzbar, weit verbreitet.
+- Fördert Benutzervertrauen und SEO.
+
+**Negativ:**
+- Zertifikate müssen regelmäßig erneuert werden.
+- Einrichtungsaufwand bei älteren Servern oder Systemen.
+
+**-> Empfehlung:** Absolut essenziell für Shrinkify. In Kombination mit Let’s Encrypt die erste Wahl.
