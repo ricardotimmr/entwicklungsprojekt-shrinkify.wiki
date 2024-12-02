@@ -241,24 +241,20 @@ Zugriff auf bestimmte Funktionen oder Daten soll je nach Nutzerrolle eingeschrä
 
 ---
 
-## 11. Erweiterte Sicherheitsfunktionen für Admins und Content-Manager.
+## 11. Erweiterte Sicherheitsfunktionen für Content-Manager.
 ### Herausforderung und Lösung  
-Um sensible Daten zu schützen, benötigen Content-Manager und Admins erweiterte Sicherheitsfunktionen. Dazu gehören eine Zwei-Faktor-Authentifizierung und das Monitoring von verdächtigen Aktivitäten.
+Um sensible Daten zu schützen, benötigen Content-Manager erweiterte Sicherheitsfunktionen.
 
 ### Wichtige Akteure  
-- **Content-Manager:** Benötigt erweiterte Sicherheitsfunktionen, um sicher auf die Daten zugreifen zu können.  
-- **Admin:** Muss in der Lage sein, die Aktivitäten zu überwachen und sicherzustellen, dass keine unbefugten Zugriffe stattfinden.  
+- **Content-Manager:** Benötigt erweiterte Sicherheitsfunktionen, um sicher auf die Daten zugreifen zu können.   
 
 ### Was wird benötigt?  
-- **Technologien:**  
-  - **Zwei-Faktor-Authentifizierung (2FA):** Google Authenticator, Authy für die Implementierung.  
-  - **Sicherheitsprotokolle:** Überwachungssysteme wie ELK Stack oder Splunk zur Erkennung von Sicherheitsvorfällen.  
+- **Technologien:**   
   - **Backend:** Node.js oder Django für die Implementierung von erweiterten Sicherheitsfunktionen.  
 
 ### Erfolgskriterien  
-- Content-Manager und Admins können sich sicher und zuverlässig einloggen.  
+- Content-Manager können sich sicher und zuverlässig einloggen.  
 - Es werden keine unbefugten Zugriffe auf die Daten zugelassen.  
 
 ### Fehlerkriterien  
-- Zwei-Faktor-Authentifizierung funktioniert nicht oder wird umgangen.  
-- Verdächtige Aktivitäten werden nicht erkannt oder protokolliert.
+- Unbefugter Zugriff auf die Daten.
