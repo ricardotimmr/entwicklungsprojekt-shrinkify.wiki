@@ -438,7 +438,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Gut geeignet für Shrinkify, da es eine einfache und kostenfreie Methode ist, HTTPS zu integrieren.
 
----
 
 ## Hashing Libraries (bcrypt, Argon2)
 **Positiv:**
@@ -454,7 +453,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Sehr geeignet für Shrinkify, insbesondere Argon2, da Sicherheit und Effizienz für Passwortschutz entscheidend sind.
 
----
 
 ## Rate Limiting (Redis, NGINX)
 **Positiv:**
@@ -470,7 +468,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Redis ist sinnvoll für Anwendungen mit komplexeren Anforderungen, NGINX ist optimal für einfaches Rate Limiting.
 
----
 
 ## HSTS (HTTP Strict Transport Security)
 **Positiv:**
@@ -484,7 +481,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Unbedingt für Shrinkify nutzen, da es Sicherheitsrisiken wie Man-in-the-Middle-Angriffe minimiert.
 
----
 
 ## OAuth & OpenId Connect
 **Positiv:**
@@ -499,7 +495,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Gut geeignet für Shrinkify, wenn Benutzerkonten und SSO benötigt werden.
 
----
 
 ## JWT (JSON Web Tokens)
 **Positiv:**
@@ -514,7 +509,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Sehr geeignet für Shrinkify, ideal für sessionlose Authentifizierung.
 
----
 
 ## Content Security Policy (CSP)
 **Positiv:**
@@ -528,7 +522,6 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Für Shrinkify wichtig, da es den Schutz vor XSS erhöht.
 
----
 
 ## HTTPS (TLS/SSL)
 **Positiv:**
