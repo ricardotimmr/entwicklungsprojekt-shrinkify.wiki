@@ -107,8 +107,8 @@
 
 ***
 
-## Backend
-### Node.js
+# Backend
+## Node.js
 
 **Positiv:**
 - Open Source, Weit verbreitet, unterstützt von einer großen Entwickler-Community
@@ -124,7 +124,7 @@
 
 -> Node.js ist eine hervorragende Wahl für Shrinkify, besonders wenn Performance und Echtzeit-Updates im Fokus stehen. Die große Community und Bibliotheken ermöglichen eine einfache Umsetzung der Datei-Handling-Anforderungen. Bei besonders intensiven Komprimierungen sollte jedoch die CPU-Belastung überwacht werden.
 
-### Express.js
+## Express.js
 **Positiv:**
 - Flexible, minimalistische Struktur
 - Unterstützt leicht erweiterbare Middleware-Module für spezifische Anforderungen wie Authentifizierung, Datei-Uploads und Logging
@@ -138,7 +138,7 @@
 
 -> Express.js ist eine gute Wahl, wenn eine flexible und leichtgewichtige Lösung gesucht wird, die auf Node.js basiert. Es bietet alle notwendigen Tools für das Datei-Handling und personalisierte Links. Es erfordert jedoch mehr Entwicklungsaufwand im Vergleich zu Frameworks mit stärker vordefinierten Strukturen wie NestJS.
 
-### NestJS
+## NestJS
 **Positiv:**
 - Bietet eine klare Struktur, die für größere Projekte nützlich ist (wie groß ist Shrinkify in diesem Zusammenhang?)
 - Enthält Funktionen für Authentifizierung, Routing und Skalierbarkeit von Anfang an
@@ -151,7 +151,7 @@
 
 -> NestJS ist ideal, wenn Skalierbarkeit und eine saubere Architektur Priorität haben. Für Shrinkify ganz gute Lösung, aber eigentlich gemacht für Anwendungen, die mit der Zeit wachsen sollen
 
-### FastAPI
+## FastAPI
 **Positiv:**
 - Hohe Performance: Sehr schnelle Verarbeitung dank Asynchronous Python (ASGI).
 - Weniger Code nötig, leicht zu lesen und zu schreiben.
@@ -164,7 +164,7 @@
 
 -> FastAPI eignet sich gut für APIs mit hohen Performance-Anforderungen. Für Shrinkify eher nicht so die perfekte Lösung. Allerdings könnte die Integration mit JavaScript-Frameworks wie Vue.js zusätzlichen Aufwand bedeuten. Außerdem besser geeignet, wenn Entwickler schon Erfahrung mit Python haben.
 
-### Django
+## Django
 **Positiv:**
 - **All-in-One-Framework**: Enthält alles, was für Entwicklung, Sicherheit und Skalierbarkeit nötig ist.
 - **Admin-Panel**: Integriertes Admin-Interface für die Verwaltung der Links und Benutzer.
@@ -176,10 +176,10 @@
 - **Monolithisch**: Weniger flexibel für Microservice-Architekturen.
 - **Kompatibilität**: Die Integration mit modernen Frontends wie Vue.js oder React kann komplexer sein.
 
-#### Fazit:
+### Fazit:
 Django ist eine solide Wahl, wenn Sicherheit und eine strukturierte Entwicklung im Vordergrund stehen. Für Shrinkify könnte es aufgrund des monolithischen Ansatzes und der potenziellen Performance-Einschränkungen weniger geeignet sein.
 
-### Spring Boot
+## Spring Boot
 
 **Positiv:**
 - **Skalierbarkeit**: Hervorragend für große, skalierbare Anwendungen geeignet.
@@ -191,11 +191,11 @@ Django ist eine solide Wahl, wenn Sicherheit und eine strukturierte Entwicklung 
 - **Komplexität**: Höhere Lernkurve, insbesondere wenn keine Java-Erfahrung vorhanden ist.
 - **Overhead**: Könnte für ein mittelgroßes Projekt wie Shrinkify zu schwergewichtig sein.
 
-#### Fazit:
+### Fazit:
 Spring Boot ist eine gute Wahl für Anwendungen, die höchste Sicherheits- und Skalierbarkeitsanforderungen haben. Für Shrinkify könnte es aufgrund der Komplexität und des Entwicklungsaufwands weniger passend sein.
 
 
-### Ruby on Rails
+## Ruby on Rails
 
 **Positiv:**
 - **Schneller Entwicklungsstart**: "Convention over Configuration" reduziert den initialen Aufwand.
@@ -206,11 +206,11 @@ Spring Boot ist eine gute Wahl für Anwendungen, die höchste Sicherheits- und S
 - **Performance**: Nicht so schnell wie Node.js oder FastAPI.
 - **Verbreitung**: Rückläufige Nutzung im Vergleich zu anderen Frameworks.
 
-#### Fazit:
+### Fazit:
 Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und klaren Anforderungen. Für Shrinkify könnte die Performance jedoch ein Problem darstellen, insbesondere bei datenintensiven Prozessen wie der Bildkomprimierung.
 
 
-### Go
+## Go
 
 **Positiv:**
 - **Hohe Performance**: Hervorragend für datenintensive Aufgaben wie Bildkomprimierung.
@@ -221,7 +221,7 @@ Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und kla
 - **Lernkurve**: Erfordert Einarbeitung, wenn das Team keine Erfahrung mit Go hat.
 - **Community**: Kleinere Community im Vergleich zu Node.js oder Python.
 
-#### Fazit:
+### Fazit:
 Go könnte eine ausgezeichnete Wahl für Shrinkify sein, wenn Performance bei der Bildkomprimierung oberste Priorität hat. Die Integration mit Frontend-Frameworks erfordert jedoch zusätzlichen Aufwand.
 
 
