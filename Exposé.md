@@ -1,3 +1,4 @@
+# Web‐Anwendung zur automatischen Dateikomprimierung für CMS
 Die Webanwendung Shrinkify ermöglicht es, große Dateien, wie Bilder, Videos und Audiodateien, automatisch zu optimieren. Das bedeutet, die Dateigröße wird reduziert, ohne die Qualität wesentlich zu beeinträchtigen, sodass weniger Speicherplatz benötigt wird und die Dateien schneller verarbeitet und übertragen werden können.
 Shrinkify sorgt dafür, dass diese Dateien vor dem Hochladen in ein Content-Management-System (CMS) komprimiert werden. Ein CMS ist eine Software, die zur Verwaltung und Veröffentlichung digitaler Inhalte wie Webseiten oder Social-Media-Plattformen verwendet wird. Mit Shrinkify lassen sich Speicherprobleme vermeiden und Leistungseinbußen verhindern, die auftreten, wenn zu große Dateien auf den Server hochgeladen werden und das CMS belasten.
 
