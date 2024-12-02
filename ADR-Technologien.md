@@ -528,3 +528,7 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 - Einrichtungsaufwand bei älteren Servern oder Systemen.
 
 **-> Empfehlung:** Absolut essenziell für Shrinkify. In Kombination mit Let’s Encrypt die erste Wahl.
+
+## Empfehlung für Shrinkify
+
+Shrinkify sollte eine umfassende Sicherheitsstrategie verfolgen, die auf HTTPS mit Let’s Encrypt basiert, HSTS und CSP zur Absicherung gegen Angriffe einsetzt, sowie Argon2 für Passwortschutz und JWT für Authentifizierung verwendet. Für Authentifizierung und Autorisierung empfiehlt sich OAuth/OpenID Connect, falls Benutzerkonten nötig sind. Rate Limiting sollte je nach Bedarf mit Redis oder NGINX implementiert werden, um API-Schutz und Brute-Force-Prävention zu gewährleisten.
