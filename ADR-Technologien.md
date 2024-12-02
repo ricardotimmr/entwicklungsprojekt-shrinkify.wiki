@@ -179,8 +179,6 @@
 #### Fazit:
 Django ist eine solide Wahl, wenn Sicherheit und eine strukturierte Entwicklung im Vordergrund stehen. Für Shrinkify könnte es aufgrund des monolithischen Ansatzes und der potenziellen Performance-Einschränkungen weniger geeignet sein.
 
----
-
 ### Spring Boot
 
 **Positiv:**
@@ -196,7 +194,6 @@ Django ist eine solide Wahl, wenn Sicherheit und eine strukturierte Entwicklung 
 #### Fazit:
 Spring Boot ist eine gute Wahl für Anwendungen, die höchste Sicherheits- und Skalierbarkeitsanforderungen haben. Für Shrinkify könnte es aufgrund der Komplexität und des Entwicklungsaufwands weniger passend sein.
 
----
 
 ### Ruby on Rails
 
@@ -212,7 +209,6 @@ Spring Boot ist eine gute Wahl für Anwendungen, die höchste Sicherheits- und S
 #### Fazit:
 Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und klaren Anforderungen. Für Shrinkify könnte die Performance jedoch ein Problem darstellen, insbesondere bei datenintensiven Prozessen wie der Bildkomprimierung.
 
----
 
 ### Go
 
@@ -228,7 +224,6 @@ Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und kla
 #### Fazit:
 Go könnte eine ausgezeichnete Wahl für Shrinkify sein, wenn Performance bei der Bildkomprimierung oberste Priorität hat. Die Integration mit Frontend-Frameworks erfordert jedoch zusätzlichen Aufwand.
 
----
 
 ## Empfehlung für Shrinkify
 Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Kombination bietet:
@@ -238,7 +233,6 @@ Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Komb
 
 Falls Performance oberste Priorität hat und das Team bereit ist, in neue Technologien zu investieren, könnte **Go** eine alternative Wahl sein.
 
----
 
 # Konvertierungstechnologien
 
