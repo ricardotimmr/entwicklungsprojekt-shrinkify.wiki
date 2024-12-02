@@ -164,10 +164,6 @@
 
 -> FastAPI eignet sich gut für APIs mit hohen Performance-Anforderungen. Für Shrinkify eher nicht so die perfekte Lösung. Allerdings könnte die Integration mit JavaScript-Frameworks wie Vue.js zusätzlichen Aufwand bedeuten. Außerdem besser geeignet, wenn Entwickler schon Erfahrung mit Python haben.
 
-
-***
-Überarbeitung noch weiter nötig
-
 ### Django
 **Positiv:**
 - **All-in-One-Framework**: Enthält alles, was für Entwicklung, Sicherheit und Skalierbarkeit nötig ist.
