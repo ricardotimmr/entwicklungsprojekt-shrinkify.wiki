@@ -148,11 +148,10 @@ Um die Flexibilität zu erhöhen, soll der Service auch das Hochladen von Dateie
 
 ## 7. Benachrichtigung mit Downloadoption an Asset-Owner senden.
 ### Herausforderung und Lösung  
-Da Uploads und Optimierungen eine Weile dauern können, möchten Asset-Owner informiert werden, wenn ihre Dateien zur Verfügung stehen. Eine E-Mail-Benachrichtigung mit einem Download-Link ermöglicht es ihnen, zu einem späteren Zeitpunkt auf ihre optimierten Dateien zuzugreifen.
+Der Asset-Owner soll die Möglichkeit haben, sich eine E-Mail mit dem Download-Link zuzuschicken.
 
 ### Wichtige Akteure  
-- **Asset-Owner:** Möchte eine Benachrichtigung erhalten, wenn seine Dateien optimiert und bereit zum Download sind.  
-- **Content-Manager:** Sorgt dafür, dass die Benachrichtigungen rechtzeitig und korrekt versendet werden.  
+- **Asset-Owner:** Möchte sich den Download-Link per E-Mail zuschicken können.  
 
 ### Was wird benötigt?  
 - **Technologien:**  
