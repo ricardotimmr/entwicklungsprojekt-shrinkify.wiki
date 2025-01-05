@@ -50,7 +50,7 @@ Eine effiziente Komprimierung muss die Dateigröße reduzieren, ohne sichtbare o
 
 ---
 
-## 3. Effiziente Reduzierung der Dateigröße durch intelligente Kompression.
+## 3. Effiziente Reduzierung der Dateigröße durch Kompression.
 ### Herausforderung und Lösung  
 Die Dateigröße muss durch intelligente Algorithmen deutlich reduziert werden, um Speicherplatz zu sparen und Downloadzeiten zu verkürzen. Gleichzeitig sollen die Algorithmen anpassbar sein, je nach Dateityp und Komplexität.  
 
