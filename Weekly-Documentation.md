@@ -1,3 +1,11 @@
+## Audit 2 - 09.12.2024
+* POC 1 fertig ausgearbeitet (Upload der Dateien)
+* POC 3 fertig ausgearbeitet (Komprimierung der Dateien)
+* POC 4 fertig ausgearbeitet (Fortschrittsanzeige)
+* POC 5 fertig ausgearbeitet (Drag and Drop)
+* Design überarbeitet (Warteliste und ältere Dateien, farblich andere Version)
+* Video aufgenommen
+
 ## Openspace 7 - 02.12.2024
 * POCs ausgearbeitet
 * ADRs ausgearbeitet
