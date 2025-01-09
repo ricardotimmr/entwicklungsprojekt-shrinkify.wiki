@@ -181,7 +181,7 @@ Um die Sicherheit der hochgeladenen Dateien zu gewährleisten, sollen die Links 
 - **Technologien:**  
   - **Token-Generierung:** JWT (JSON Web Tokens) für die Verschlüsselung der Links.  
   - **Backend:** Node.js oder Python zur Generierung und Verwaltung der Links.  
-  - **Datenbank:** MongoDB oder PostgreSQL für die Speicherung und Verwaltung der Links und ihrer Gültigkeitsdauer.  
+  - **Datenbank:** SQLite für die Speicherung und Verwaltung der Links und ihrer Gültigkeitsdauer.  
 
 ### Erfolgskriterien  
 - Upload- und Download-Links sind nur innerhalb des festgelegten Zeitrahmens gültig.  
