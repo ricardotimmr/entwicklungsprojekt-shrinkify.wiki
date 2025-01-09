@@ -1,6 +1,5 @@
 ## Openspace 9 - 13.01.2025
 * POC 2 fertig ausgearbeitet (Qualität der Kompression)
-* POC 6 fertig ausgearbeitet (Alternative Upload-Quellen)
 * POC 7 fertig ausgearbeitet (Email Benachrichtigung)
 * POC 8 fertig ausgearbeitet (Erstellung begrenzter Links)
 * READMEs in Ordnern hinzugefügt
