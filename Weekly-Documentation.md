@@ -2,7 +2,10 @@
 * POC 2 fertig ausgearbeitet (Qualität der Kompression)
 * POC 7 fertig ausgearbeitet (Email Benachrichtigung)
 * POC 8 fertig ausgearbeitet (Erstellung begrenzter Links)
+* POC 9 fertig ausgearbeitet (Link Sicherheit)
 * READMEs in Ordnern hinzugefügt
+* Grundlagen angebunden (Design-Basics, CSS, Fonts, etc.)
+* Beginn Frontend
 
 ## Openspace 8 - 16.12.2024
 * POCs weitergearbeitet (noch nicht sehenswert)
