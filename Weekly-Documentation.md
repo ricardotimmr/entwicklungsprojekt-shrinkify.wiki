@@ -1,3 +1,11 @@
+## Audit 3 - 20.01.2025
+* Index Seite Design
+* Index Seite Frontend
+* Content Manager Seite Frontend
+* Asset Owner Seite Frontend
+* Docker Anbindung
+* Verbindung zum Backend (POCs Zusammenführung)
+
 ## Openspace 9 - 13.01.2025
 * POC 2 fertig ausgearbeitet (Qualität der Kompression)
 * POC 7 fertig ausgearbeitet (Email Benachrichtigung)
