@@ -104,6 +104,11 @@
 
 **Mias und ChatGPTs Empfehlung:** Vue.js (nach ChatGPT in Kombi mit TailwindCSS)
 
+## Finale Entscheidung: Vanilla
+- Einfindung in Framework zeitaufwändig 
+- Durch Vanilla schnellere Entwicklung ohne zusätzliches SetUp 
+- Shrinkify benötigt keine komplexen UI-Interaktionen, die ein Framework rechtfertigen würden 
+
 
 ***
 
@@ -224,6 +229,7 @@ Ruby on Rails eignet sich für Projekte mit schnellem Entwicklungsbedarf und kla
 ### Fazit:
 Go könnte eine ausgezeichnete Wahl für Shrinkify sein, wenn Performance bei der Bildkomprimierung oberste Priorität hat. Die Integration mit Frontend-Frameworks erfordert jedoch zusätzlichen Aufwand.
 
+***
 
 ## Empfehlung für Shrinkify
 Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Kombination bietet:
@@ -233,6 +239,7 @@ Für Shrinkify empfiehlt sich **Node.js mit Express.js oder NestJS**. Diese Komb
 
 Falls Performance oberste Priorität hat und das Team bereit ist, in neue Technologien zu investieren, könnte **Go** eine alternative Wahl sein.
 
+***
 
 # Konvertierungstechnologien
 
@@ -328,13 +335,15 @@ Falls Performance oberste Priorität hat und das Team bereit ist, in neue Techno
 - Fokussiert auf druckbezogene Dateitypen
 - Konfiguration und Nutzung können komplex sein
 
+***
+
 ## Empfehlung für Shrinkify
 
 Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
 - ImageMagick: Für allgemeine Bildverarbeitung und -komprimierung auf einer Vielzahl von Formaten.
 - Sharp: Ideal für eine JavaScript/Node.js-Umgebung aufgrund seiner Geschwindigkeit und Effizienz.
 
----
+***
 
 # Containerisierungstechnologien
 ## Docker
@@ -405,6 +414,8 @@ Für das Projekt Shrinkify sind die folgenden Technologien sinnvoll:
 - Begrenzung auf Umgebungen, die Docker verwenden
 - Im Vergleich zu Kubernetes weniger leistungsstark in groß angelegten Orchestrierungen
 
+***
+
 ## Empfehlung für Shrinkify
 
 Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll, wäre die folgende Kombination von Technologien sinnvoll:
@@ -412,7 +423,10 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 - Docker + Docker Compose: Zusätzlich zur vorhandenen Erfahrung ermöglicht Docker Compose eine schnelle und unkomplizierte Verwaltung von Multi-Container-Anwendungen durch eine einfache Konfigurationsdatei. Es bietet eine konsistente Entwicklungs- und Testumgebung, die für unterschiedliche Umgebungen repliziert werden kann, und ist dabei ressourcenschonender als vollständige virtuelle Maschinen.
 - Kubernetes + Helm: Sollte Shrinkify eine Skalierung erfordern, bieten Kubernetes und Helm die leistungsstarken Orchestrierungs- und Verwaltungsmöglichkeiten, obwohl sich ein gewisser Lernaufwand ergibt.
 
----
+## Finale Entscheidung: Docker
+- reicht für Containerisierung und sichert eine einfache, portable Umgebung
+
+***
 
 
 # Sicherheit
@@ -529,6 +543,16 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 **-> Empfehlung:** Absolut essenziell für Shrinkify. In Kombination mit Let’s Encrypt die erste Wahl.
 
+***
+
 ## Empfehlung für Shrinkify
 
 Shrinkify sollte eine umfassende Sicherheitsstrategie verfolgen, die auf HTTPS mit Let’s Encrypt basiert, HSTS und CSP zur Absicherung gegen Angriffe einsetzt, sowie Argon2 für Passwortschutz und JWT für Authentifizierung verwendet. Für Authentifizierung und Autorisierung empfiehlt sich OAuth/OpenID Connect, falls Benutzerkonten nötig sind. Rate Limiting sollte je nach Bedarf mit Redis oder NGINX implementiert werden, um API-Schutz und Brute-Force-Prävention zu gewährleisten.
+
+##Finale Entscheidung: JWT
+- Leichte, sichere und effiziente Lösung, um personalisierte Upload-Links zu schützen
+
+Hauptgrund, weswegen wir der ursprünglichen Sicherheitsstrategie nicht exakt gefolgt sind: 
+- Keine Verwendung von Login-System mit Benutzerkonten
+
+***
