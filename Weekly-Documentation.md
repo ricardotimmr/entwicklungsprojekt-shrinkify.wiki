@@ -1,3 +1,17 @@
+## Audit 4 - 24.02.2025
+* Backend Verbindung Content Manager - Asset Owner (inkl. POC 8)
+* Anbindung der letzten POCs (POC 3, POC 5, POC 6)
+* Plakat fertig
+* Video Aufnahme
+* Repo aufgeräumt
+* Code Cleanup
+
+## Openspace 11 - 10.02.2025
+* Design Plakat angefangen
+
+## Openspace 10 - 27.01.2025
+Projektarbeit unterbrochen wegen Prüfungsphase
+
 ## Audit 3 - 20.01.2025
 * Index Seite Design
 * Index Seite Frontend
