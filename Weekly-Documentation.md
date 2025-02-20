@@ -1,7 +1,7 @@
 ## Audit 4 - 24.02.2025
 * [Backend Verbindung Content Manager - Asset Owner](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/pull/49) (inkl. POC 8)
 * Anbindung der letzten POCs (POC 3, POC 5, POC 6)
-* Plakat fertig
+* [Plakat](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Plakat) fertig
 * Video Aufnahme
 * Repo aufgeräumt
 * Code Cleanup
@@ -31,26 +31,26 @@ Projektarbeit unterbrochen wegen Prüfungsphase
 
 ## Openspace 8 - 16.12.2024
 * POCs weitergearbeitet (noch nicht sehenswert)
-* Design fertiggestellt (alle herunterladen neu positioniert + Admin Seite erstellt)
+* [Design](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Design) fertiggestellt (alle herunterladen neu positioniert + Admin Seite erstellt)
 
 ## Audit 2 - 09.12.2024
 * [POC 1](https://github.com/users/ricardotimmr/projects/2/views/1?filterQuery=POC+1&pane=issue&itemId=89704583&issue=ricardotimmr%7Centwicklungsprojekt-shrinkify%7C18) fertig ausgearbeitet (Upload der Dateien)
 * [POC 3](https://github.com/users/ricardotimmr/projects/2/views/1?filterQuery=POC+1&pane=issue&itemId=89732871&issue=ricardotimmr%7Centwicklungsprojekt-shrinkify%7C19) fertig ausgearbeitet (Komprimierung der Dateien)
 * [POC 4](https://github.com/users/ricardotimmr/projects/2/views/1?filterQuery=POC+1&pane=issue&itemId=89704409&issue=ricardotimmr%7Centwicklungsprojekt-shrinkify%7C16) fertig ausgearbeitet (Fortschrittsanzeige)
 * [POC 5](https://github.com/users/ricardotimmr/projects/2/views/1?filterQuery=POC+1&pane=issue&itemId=89704489&issue=ricardotimmr%7Centwicklungsprojekt-shrinkify%7C17) fertig ausgearbeitet (Drag and Drop)
-* Design überarbeitet (Warteliste und ältere Dateien, farblich andere Version)
+* [Design](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Design) überarbeitet (Warteliste und ältere Dateien, farblich andere Version)
 * Video aufgenommen
 
 ## Openspace 7 - 02.12.2024
 * [PoCs](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Proof-of-Concepts) ausgearbeitet
 * [ADRs](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Architecture-Decision-Records) ausgearbeitet
-* Design Asset Owner Seite überarbeitet (Dateien Anzeige und Warteliste)
+* [Design](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Design) Asset Owner Seite überarbeitet (Dateien Anzeige und Warteliste)
 
 ## Openspace 6 - 25.11.2024
-* Design Asset Owner Seite
+* [Design](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Design) Asset Owner Seite
 
 ## Openspace 5 - 18.11.2024
-* Design Asset Owner Seite
+* [Design](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Design) Asset Owner Seite
 
 ## Audit 1 - 11.11.2024
 * Überarbeitung der [PoCs](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Proof-of-Concepts) (Unterherausforderungen erstellt, spezifiziert)
