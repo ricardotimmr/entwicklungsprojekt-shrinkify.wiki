@@ -7,7 +7,7 @@
 * Code Cleanup
 
 ## Openspace 11 - 10.02.2025
-* Design Plakat angefangen
+* Design [Plakat](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Plakat) angefangen
 
 ## Openspace 10 - 27.01.2025
 Projektarbeit unterbrochen wegen Prüfungsphase
