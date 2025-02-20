@@ -549,7 +549,7 @@ Für das Projekt Shrinkify, das möglicherweise in großem Maßstab wachsen soll
 
 Shrinkify sollte eine umfassende Sicherheitsstrategie verfolgen, die auf HTTPS mit Let’s Encrypt basiert, HSTS und CSP zur Absicherung gegen Angriffe einsetzt, sowie Argon2 für Passwortschutz und JWT für Authentifizierung verwendet. Für Authentifizierung und Autorisierung empfiehlt sich OAuth/OpenID Connect, falls Benutzerkonten nötig sind. Rate Limiting sollte je nach Bedarf mit Redis oder NGINX implementiert werden, um API-Schutz und Brute-Force-Prävention zu gewährleisten.
 
-##Finale Entscheidung: JWT
+## Finale Entscheidung: JWT
 - Leichte, sichere und effiziente Lösung, um personalisierte Upload-Links zu schützen
 
 Hauptgrund, weswegen wir der ursprünglichen Sicherheitsstrategie nicht exakt gefolgt sind: 
