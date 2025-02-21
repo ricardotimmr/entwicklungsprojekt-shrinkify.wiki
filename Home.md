@@ -90,7 +90,7 @@ Admins können über ein Dashboard Vorgaben wie Dateigröße und Auflösung eins
 ## Technologie-Stack
 
 Die genaue Technologie wird im Laufe des Projekts festgelegt. Mögliche Technologien könnten umfassen:
-- **Frontend**: HTML, CSS,  JavaScript, Jetpack Compose 
+- **Frontend**: HTML, CSS,  JavaScript
 - **Backend**: Node.js, Express.js  
 - **Upload**: Multer, Google Drive,  Dropbox
 - **Dateiverarbeitung (Komprimierung)**: Sharp
