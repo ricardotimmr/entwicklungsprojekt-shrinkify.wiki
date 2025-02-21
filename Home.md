@@ -1,12 +1,12 @@
 # Willkommen zum Projekt-Wiki
 
-Willkommen im Wiki der Web-Anwendung zur Dateikomprimierung! Dieses Projekt hat das Ziel, eine einfache und effiziente Möglichkeit für Kunden zu bieten, große Bilder, Videos und Audiodateien vor dem Hochladen in ein Content-Management-System (CMS) automatisch zu optimieren. Hier findest du alle relevanten Informationen zur Entwicklung, den Funktionen und der Nutzung dieser Anwendung.
+Willkommen im Wiki der Web-Anwendung zur Dateikomprimierung! Dieses Projekt hat das Ziel, eine einfache und effiziente Möglichkeit für Kunden zu bieten, große Bilder vor dem Hochladen in ein Content-Management-System (CMS) automatisch zu optimieren. Hier findest du alle relevanten Informationen zur Entwicklung, den Funktionen und der Nutzung dieser Anwendung.
 
 ---
 
 ## Inhalt
 
-1. [Projektübersicht](#projektübersicht)
+1. [Übersicht des Wiki](#übersicht-des-wiki)
 2. [Funktionen der Anwendung](#funktionen-der-anwendung)
 3. [Verwendung](#verwendung)
 4. [Technologie-Stack](#technologie-stack)
@@ -19,9 +19,24 @@ Willkommen im Wiki der Web-Anwendung zur Dateikomprimierung! Dieses Projekt hat 
 
 ---
 
-## Projektübersicht
+## Übersicht des Wiki
 
-Die Web-Anwendung bietet eine Lösung für Kunden, die Dateien wie Bilder, Videos und Audiodateien vor dem Hochladen in ein CMS optimieren müssen, um Speicherprobleme und Performance-Einbußen zu verhindern. Sie unterstützt die automatische Komprimierung und Optimierung von Dateien und sorgt für eine einfache Handhabung, ohne dass die Kunden technische Details anpassen müssen.
+Das Wiki enthält viele hilfreiche Artefakte und Dokumentationen zum Projekt Shrikify.
+
+### Grundlegende Dokumentationen, Planungen und Architektur Skizzen: 
+- [Exposé](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Expos%C3%A9)
+- [Martkrecherche](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Martkrecherche) 
+- [Concept Map](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Concept-Map)
+- [User Flows](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/User-Flows)
+- [Personas](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Personas)
+- [Proof of Concepts](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Proof-of-Concepts)
+- [Architecture Decision Records](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Architecture-Decision-Records)
+
+### Darstellung und Design: 
+- [User Interface Design](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/User-Interface-Design)
+- [Plakat](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Plakat)
+
+Das Projekt Tagebuch in Form einer wöchentlichen Dokumentation finden sie [hier](https://github.com/ricardotimmr/entwicklungsprojekt-shrinkify/wiki/Weekly-Documentation).
 
 ---
 
@@ -30,8 +45,6 @@ Die Web-Anwendung bietet eine Lösung für Kunden, die Dateien wie Bilder, Video
 1. **Automatische Dateikomprimierung und Optimierung:**
    - Die Web-Anwendung unterstützt verschiedene Dateiformate, darunter:
      - Bilder: JPEG, PNG
-     - Videos: MP4, MOV
-     - Audiodateien: MP3, WAV
    - Dateien werden automatisch nach vorgegebenen Parametern (z.B. Dateigröße, Auflösung, Komprimierungsgrad) optimiert.
 
 2. **Einfacher und personalisierter Dateiupload:**
@@ -52,19 +65,15 @@ Die Web-Anwendung bietet eine Lösung für Kunden, die Dateien wie Bilder, Video
    - Admins können über ein übersichtliches Dashboard Vorgaben für die Dateikomprimierung, Dateigröße und Auflösung festlegen.
    - Das Dashboard ermöglicht auch die Erstellung und Verwaltung von personalisierten Links sowie die Überwachung des verbleibenden Guthabens der Kunden.
 
-7. **Responsives Design:**
-   - Sowohl das Admin-Dashboard als auch die Kunden-Oberfläche sind vollständig mobilfreundlich und passen sich verschiedenen Bildschirmgrößen an.
-
-8. **Fehlermeldungen und Upload-Abbruch:**
+7. **Fehlermeldungen und Upload-Abbruch:**
    - Kunden erhalten verständliche Fehlermeldungen, wenn Probleme auftreten (z.B. Dateiformat nicht unterstützt).
-   - Der Upload-Vorgang kann jederzeit abgebrochen werden, falls eine falsche Datei ausgewählt wurde.
+   - Der Upload-Vorgang kann abgebrochen werden, falls eine falsche Datei ausgewählt wurde.
 
-9. **Fortschrittsanzeige:**
+8. **Fortschrittsanzeige:**
    - Während des Uploads und der Optimierung sehen Kunden eine Fortschrittsanzeige, die den Status des Prozesses zeigt.
 
-10. **Benachrichtigungen:**
+9. **Benachrichtigungen:**
     - Kunden werden benachrichtigt, wenn ihre Dateien erfolgreich optimiert wurden und bereit zum Download sind.
-    - Optional können Benachrichtigungen per E-Mail versendet werden, wenn Dateien zur Verfügung stehen oder das Guthaben erschöpft ist.
 
 ---
 
@@ -81,10 +90,13 @@ Admins können über ein Dashboard Vorgaben wie Dateigröße und Auflösung eins
 ## Technologie-Stack
 
 Die genaue Technologie wird im Laufe des Projekts festgelegt. Mögliche Technologien könnten umfassen:
-- **Frontend**: -
-- **Backend**: -
-- **Datenbank**: -
-- **Dateiverarbeitung**: -
+- **Frontend**: HTML, CSS,  JavaScript, Jetpack Compose 
+- **Backend**: Node.js, Express.js  
+- **Upload**: Multer, Google Drive,  Dropbox
+- **Dateiverarbeitung (Komprimierung)**: Sharp
+- **Datenbank**: SQLite
+- **Sicherheit**: Jsonwebtoken, Input Validation
+- **Deployment**: Docker
 
 ---
 
@@ -125,7 +137,7 @@ Eine visuelle Übersicht und detaillierte Projektplanung findest du auf dem Miro
   Links können zeitlich begrenzt werden, basierend auf den Einstellungen des Admins. Nach Ablauf des Zeitraums ist kein Zugriff mehr möglich.
 
 - **Kann ich den Upload abbrechen?**  
-  Ja, der Upload kann während des Prozesses abgebrochen werden.
+  Ja, nach der Auswahl der Dateien können Dateien entfernt werden, falls diese falsch ausgewählt wurden.
 
 ---
 
