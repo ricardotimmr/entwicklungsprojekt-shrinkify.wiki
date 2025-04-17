@@ -1,4 +1,4 @@
-# Commit-Konvention (Deutsch)
+# Commit-Konvention
 
 ## Typen
 
