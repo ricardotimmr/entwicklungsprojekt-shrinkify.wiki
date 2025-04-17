@@ -1,42 +1,62 @@
-### Types
-* API relevant changes
-    * `feat` Commits, that adds or remove a new feature
-    * `fix` Commits, that fixes a bug
-* `refactor` Commits, that rewrite/restructure your code, however does not change any API behaviour
-    * `perf` Commits are special `refactor` commits, that improve performance
-* `style` Commits, that do not affect the meaning (white-space, formatting, missing semi-colons, etc)
-* `test` Commits, that add missing tests or correcting existing tests
-* `docs` Commits, that affect documentation only
-* `build` Commits, that affect build components like build tool, ci pipeline, dependencies, project version, ...
-* `ops` Commits, that affect operational components like infrastructure, deployment, backup, recovery, ...
-* `chore` Miscellaneous commits e.g. modifying `.gitignore`
+# Commit-Konvention (Deutsch)
 
-### Scopes
-The `scope` provides additional contextual information.
-* Is an **optional** part of the format
-* Allowed Scopes depends on the specific project
-* Don't use issue identifiers as scopes
+## Typen
 
-### Breaking Changes Indicator
-Breaking changes should be indicated by an `!` before the `:` in the subject line e.g. `feat(api)!: remove status endpoint`
-* Is an **optional** part of the format
+### API-relevante Änderungen
+- `feat`: Commits, die ein neues Feature hinzufügen oder entfernen  
+- `fix`: Commits, die einen Fehler beheben
 
-### Description
-The `description` contains a concise description of the change.
-* Is a **mandatory** part of the format
-* Use the imperative, present tense: "change" not "changed" nor "changes"
-  * Think of `This commit will...` or `This commit should...`
-* Don't capitalize the first letter
-* No dot (`.`) at the end
+### Code-Umstrukturierung
+- `refactor`: Commits, die den Code umstrukturieren oder neu schreiben, ohne das API-Verhalten zu ändern  
+- `perf`: Spezielle `refactor`-Commits, die die Performance verbessern
 
-### Body
-The `body` should include the motivation for the change and contrast this with previous behavior.
-* Is an **optional** part of the format
-* Use the imperative, present tense: "change" not "changed" nor "changes"
-* This is the place to mention issue identifiers and their relations
+### Sonstige Typen
+- `style`: Commits, die keine inhaltlichen Änderungen verursachen (z. B. Formatierung, Leerzeichen, Semikolons)
+- `test`: Commits, die Tests hinzufügen oder bestehende Tests korrigieren
+- `docs`: Commits, die ausschließlich die Dokumentation betreffen
+- `build`: Commits, die das Build-System betreffen (z. B. Build-Tools, CI/CD, Abhängigkeiten, Versionierung)
+- `ops`: Commits, die operative Komponenten wie Infrastruktur, Deployment, Backup oder Recovery betreffen
+- `chore`: Sonstige Aufgaben, z. B. Änderungen an `.gitignore` oder an Konfigurationsdateien
 
-### Footer
-The `footer` should contain any information about **Breaking Changes** and is also the place to **reference Issues** that this commit refers to.
-* Is an **optional** part of the format
-* **optionally** reference an issue by its id.
-* **Breaking Changes** should start with the word `BREAKING CHANGES:` followed by space or two newlines. The rest of the commit message is then used for this.
+## Scopes (Geltungsbereiche)
+
+- Der `scope` gibt zusätzlichen Kontext zur Änderung.
+- Ist ein **optionaler** Bestandteil des Formats.
+- Gültige Scopes sind projektspezifisch festzulegen.
+- Keine Verwendung von Issue-IDs als Scope.
+
+**Beispiel:**  
+`feat(ui): implementiere dark-mode-toggle`
+
+## Breaking Changes
+
+Breaking Changes sollten durch ein **Ausrufezeichen `!` vor dem Doppelpunkt** gekennzeichnet werden:
+
+**Beispiel:**  
+`feat(api)!: entferne status-endpunkt`
+
+Dies ist ein **optionaler** Bestandteil des Formats.
+
+## Beschreibung (`description`)
+
+- Ist ein **verpflichtender** Bestandteil des Commit-Formats
+- Verwendung des **Imperativs im Präsens**:  
+  – korrekt: „füge hinzu“  
+  – nicht korrekt: „hinzugefügt“, „fügt hinzu“
+- Keine Großschreibung am Anfang
+- Kein Punkt am Ende
+
+**Beispiel:**  
+`fix(auth): behebe token-ablauf bei inaktivität`
+
+## Body (optional)
+
+- Erläutert die Motivation für die Änderung
+- Vergleicht vorheriges und aktuelles Verhalten
+- Ebenfalls im Imperativ Präsens formuliert
+- Hier können Issue-IDs erwähnt werden (z. B. `#42`)
+
+## Footer (optional)
+
+- Enthält zusätzliche Hinweise oder Referenzen
+- Breaking Changes werden hier ausführlich dokumentiert
